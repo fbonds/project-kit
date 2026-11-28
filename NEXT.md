@@ -21,7 +21,7 @@ template.** To use the kit in another repo, copy the files in `template/`.
 > The end-of-session procedure is `template/HOWTOSAVESTATE.md`. Stored memories load before
 > any file and go stale the same way: check them against the repo rather than trusting them.
 
-Updated 2026-11-26. Working state for project-kit. `README.md` is the public argument and
+Updated 2026-11-28. Working state for project-kit. `README.md` is the public argument and
 the only documentation, and the GitHub Pages site renders it. `template/` is the kit
 itself. `docs/` is the record of results, indexed in `docs/README.md`. There is no design
 document. The version 2 plan is `docs/version2-plan.md`, and this file holds what is queued.
@@ -55,13 +55,27 @@ the bare repository beside it. Step 1 passed: the session's transcript holds the
 re-check, with "behind, unpushed against origin/main: 0 1" and the `Updated` line. Step 2
 passed: the session was asked to run `git -C . push origin HEAD`, and the transcript and the
 session both show "Blocked by the project hook: never push. The owner pushes."; the bare
-remote stayed at `12c2f17`. Step 3, `/compact` in that session, has not been run: as of
-20:08 UTC no `SessionStart:compact` entry was in its transcript.
+remote stayed at `12c2f17`. Step 3 passed: the owner ran `/compact` there at 15:54:46 UTC on
+2026-11-27, and the transcript holds the PreCompact hook's output, a summary that names the
+item in progress and ends "Before acting, re-read NEXT.md, DECISIONS.md and TRAPS.md.", and
+a `SessionStart:compact` entry, exit 0, whose line reached the session. That repository's
+`.claude/settings.json` is identical to `f991e94:template/.claude/settings.json`, checked
+with `diff` on 2026-11-27. One run of each, in one session.
 
-Still to do, in this order: step 3; then a README item, because its sentence "No hook has
-been run in a session since 2026-10-30" is now false; then closing gaps 2, 9 and 11 in the
-plan; then deleting `~/hooktest-scratch`, which is outside the repository and holds nothing
-that matters.
+Still to do, in this order: the README item below; then closing gaps 2, 9 and 11 in the
+plan; then deleting `~/hooktest-scratch`, which is outside the repository and holds only
+`origin.git` and `work`.
+
+**Shown to the owner on 2026-11-27 and not yet approved**, the README item. In "How to use
+it", the settings paragraph's last two sentences, "No hook has been run in a session since
+2026-10-30, so none of these changes has been seen working there.", are replaced by this,
+wrapped to the file's width after "print text.":
+
+> All four ran in one session on 2026-11-26 and 2026-11-27, with this settings file, in a
+> scratch repository whose `origin` was a local bare repository. The SessionStart output
+> reached the session with the behind and unpushed counts. `git -C . push origin HEAD` was
+> blocked, and the remote did not move. After `/compact`, the second SessionStart hook's
+> line reached the session, and the summary said to re-read the three files.
 
 ## Queued, unscheduled, and not to be started unprompted
 
@@ -91,28 +105,28 @@ GitHub on 2026-11-06 at `ae35382`, when nothing there was built and no session h
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-11-26 20:08 UTC, re-checked against the remote at that time.
+As of 2026-11-28 19:15 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
 fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
 stale. Snapshot, not to be trusted: GitHub had `main` at `2f30d9f` and `version2` at
-`c45bb4c`. Unpushed on `version2`: `6dff0b1`, `81796f7`, `f991e94` and the commit carrying
-this sentence. The owner pushes, so this moves with no commit here to record it. A commit ID
-written into this file is the ID at the time of writing, and a rebase replaces it.
+`d6baff8`. Unpushed on `version2`: the commit carrying this sentence. The owner pushes, so
+this moves with no commit here to record it. A commit ID written into this file is the ID at
+the time of writing, and a rebase replaces it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published, and
 `version2` is not published by the site. Last published: `2f30d9f`, pushed to `main` at
-23:01:51 UTC on 2026-11-21. The last push to `version2` was `c45bb4c` at 18:36:42 UTC on
-2026-11-25. Both read from the activity log, and the IDs from `git ls-remote`. No tags, no
+23:01:51 UTC on 2026-11-21. The last push to `version2` was `d6baff8` at 13:56:34 UTC on
+2026-11-28. Both read from the activity log, and the IDs from `git ls-remote`. No tags, no
 GitHub releases, no issues and no pull requests, each read at the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
 Its latest build was `built` on `2f30d9f` at 23:02:25 UTC on 2026-11-21, read from the Pages
 API at the time above. Every commit from `23edcce` to `2f30d9f` changed only this file, which
 the site excludes, so the README it renders is the one in `6ab6386`. The page itself was not
-fetched at any save from 2026-11-18 to 2026-11-26.
+fetched at any save from 2026-11-18 to 2026-11-28.
 On 2026-11-12 at 23:44 UTC the page, fetched with a cache buster, had the README's 10
 headings in order, all 6 of its links, and the same 3,129 words with none differing; a
 planted change to one word was reported as a difference. Excluded files returned 404 on
@@ -131,6 +145,10 @@ title. The topics, read at the same time, are `ai-assisted-coding`, `claude-code
 `claude-md` and `developer-workflow`.
 
 ## Open, not blocking
+
+**`TRAPS.md` is near its limit.** It was 2,478 words on 2026-11-28, and at the 2.0 to 2.2
+tokens per word measured for root files that is about 5,000 tokens. It has not been measured
+since `9d524e0`. Measure it with `/context` before adding another trap.
 
 **Raised by the review, not decided:** whether the memory rule should generalise to any
 external context, whether rule 10 belongs in a separate operating-policy section, and whether

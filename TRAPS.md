@@ -208,3 +208,8 @@ placeholder strings before `git commit` with `&&`. With no matches `grep -c` pri
 exits 1, so the chain stopped at the check that had passed, and nothing was committed.
 Recognise it: a `grep` used as a guard where success means no match. Test its output, such
 as `test "$(grep -c ...)" = 0`, rather than its exit status.
+
+**A paste that starts with a slash command runs it here.** On 2026-11-27 the owner pasted the
+scratch session's `/compact` output into this session, and Claude Code ran `/compact` here
+with the rest of the paste as its instructions. Nothing was lost. Recognise it: output to be
+pasted that begins with `/`. Paste it after a word of text.
