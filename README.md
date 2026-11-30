@@ -154,8 +154,11 @@ hook then counted against `origin/main`. Its present form was tested on 2026-11-
 and a feature branch, where the earlier form failed. The push hook was tested on 2026-11-25
 from the same three shells with nine commands it should block and eight it should allow,
 including `git -C . push` and a commit message containing "push". The compaction hooks only
-print text. No hook has been run in a session since 2026-10-30, so none of these changes has
-been seen working there.
+print text. All four ran in one session on 2026-11-26 and 2026-11-27, with this settings
+file, in a scratch repository whose `origin` was a local bare repository. The SessionStart
+output reached the session with the behind and unpushed counts. `git -C . push origin HEAD`
+was blocked, and the remote did not move. After `/compact`, the second SessionStart hook's
+line reached the session, and the summary said to re-read the three files.
 
 ### The ten standards
 
