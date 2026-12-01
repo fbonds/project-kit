@@ -33,37 +33,14 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-**The version 2 overhaul, on the `version2` branch** (from 2026-11-21). The decision is in
-`DECISIONS.md`, "project-kit is the owner's personal methodology". The gaps it works
-through are in `docs/version2-plan.md`, and what each source says about them is in
-`docs/research-2026-11-23-sources.md`.
-
-Closed on 2026-11-24: gaps 6, 8 and 10. The plan says what each changed and what is still
-untested.
-
-Closed on 2026-11-25: gaps 1 and 15, with gaps 3, 13 and 14 partly closed, by
-`template/HOWTOBUILD.md` (`094b894`) and its Prior art credits (`c45bb4c`). The plan says
-what each still lacks. `HOWTOBUILD.md` has not been used on real work.
-
-Closed on 2026-11-30: gaps 2, 9 and 11, by the hooks in `template/.claude/settings.json`
-(`f991e94`), under the Decided entry "Hooks enforce only rules with no exceptions"
-(`81796f7`). The owner ran all four in one session on 2026-11-26 and 2026-11-27, in a
-scratch repository at `~/hooktest-scratch/work`, and the README records the result
-(`7369b42`). The plan says what each gap still leaves untested, and gap 10 now records that
-the SessionStart hook with no matcher also ran after compaction.
-
-On 2026-12-01: gaps 18 to 21 were added from github.com/mattpocock/skills, read at
-`fe3b143`. Gap 4 closed (`2a9ac04`): the README's opening no longer says code need not be
-read. Gap 18 closed (`d305b6a`): `template/DECISIONS.md` has a bar for what goes in. Gap 22
-was added and closed (`01cc112`): `template/TRAPS.md` says when a trap leaves. All 27 traps
-here were checked against that rule the same day and none qualified (`761e667`). Two long
-Decided entries were shortened to make room (`0573efd`). `~/hooktest-scratch` was deleted.
-
-Then, in the order the owner accepted the same day: gaps 16 and 17 closed as already decided
-and as not taken, 19, 12, 14, 13, 20, 3 and 7 closed, and gaps 5 and 21 closed as not taken
-when the owner rejected a test harness for budget. Every gap in the plan is closed. Not
-decided: when `version2` is merged to `main`, which publishes it, and the GitHub
-description's "Three Markdown files", which only the owner can change.
+Nothing. Version 2 is finished and published. It was worked on the `version2` branch from
+2026-11-21, under the Decided entry "project-kit is the owner's personal methodology", and
+every one of the 22 gaps in `docs/version2-plan.md` is closed or marked not taken. What each
+source says is in `docs/research-2026-11-23-sources.md`. The owner merged it into `main` on
+2026-12-01 as a fast-forward from `2f30d9f` to `e6044f6`, with no merge commit, and pushed
+it. The plan says what each gap still leaves untested, and `HOWTOBUILD.md` has not been used
+on real work. The owner now uses the kit on real work and tests it by hand, as Decided
+records.
 
 ## Queued, unscheduled, and not to be started unprompted
 
@@ -81,44 +58,46 @@ details exist or will be supplied, and the README's start date had become 16 Sep
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-12-01 17:24 UTC, re-checked against the remote at that time.
+As of 2026-12-01 18:15 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
 fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
-stale. Snapshot, not to be trusted: GitHub had `main` at `2f30d9f` and `version2` at
-`761e667`. Unpushed on `version2`: the commit carrying this sentence. The owner pushes, so
-this moves with no commit here to record it. A commit ID written into this file is the ID at
+stale. Snapshot, not to be trusted: GitHub had `main` at `e6044f6` and `version2` at
+`04ee41e`. Unpushed on `main`: the commit carrying this sentence. Local `version2` was at
+`e6044f6`, one ahead of GitHub's, and is no longer worked on. The owner pushes, so this moves
+with no commit here to record it. A commit ID written into this file is the ID at
 the time of writing, and a rebase replaces it.
 
-**Unreleased.** Nothing is released separately. Pushed to `main` is published, and
-`version2` is not published by the site. Last published: `2f30d9f`, pushed to `main` at
-23:01:51 UTC on 2026-11-21. The last push to `version2` was `761e667` at 17:23:29 UTC on
-2026-12-01. Both read from the activity log, and the IDs from `git ls-remote`. No tags, no
-GitHub releases, no issues and no pull requests, each read at the time above.
+**Unreleased.** Nothing is released separately. Pushed to `main` is published. Last
+published: `e6044f6`, pushed to `main` at 18:10:30 UTC on 2026-12-01, read from the activity
+log, with the ID from `git ls-remote`. The last push to `version2` was `04ee41e` at 18:09:04
+UTC the same day. No tags, no GitHub releases, no issues and no pull requests, each read at
+the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
-Its latest build was `built` on `2f30d9f` at 23:02:25 UTC on 2026-11-21, read from the Pages
-API at the time above. Every commit from `23edcce` to `2f30d9f` changed only this file, which
-the site excludes, so the README it renders is the one in `6ab6386`. The page itself was not
-fetched at any save from 2026-11-18 to 2026-12-01.
-On 2026-11-12 at 23:44 UTC the page, fetched with a cache buster, had the README's 10
-headings in order, all 6 of its links, and the same 3,129 words with none differing; a
-planted change to one word was reported as a difference. Excluded files returned 404 on
-2026-11-12. The external-link script running inside a frame was tested and passed on
-2026-11-12 by the Claude Code session updating fletcherbonds.com, as the owner reported; no
-session here saw it. The owner reported the page looks right on desktop and phone the same
-day; no session here viewed it.
+Its latest build was `built` on `e6044f6` at 18:11:11 UTC on 2026-12-01, read from the Pages
+API. The page, fetched with a cache buster at about 18:12 UTC, had the README's 10 headings
+in order, the title "project-kit | A solo methodology for Claude Code", and "six Markdown
+files". Its words matched the README's once curly apostrophes were normalised, apart from the
+numbers 1 to 10, which the page renders as list markers, and the theme's footer and heading
+anchors. `NEXT.md`, `DECISIONS.md` and `template/CLAUDE.md` returned 404. Not done this time:
+a planted change to show the comparison can fail, which was done on 2026-11-12, and viewing
+the page in a browser.
 
-**Outside the repository.** The GitHub description and topics change with no commit here.
-Read from the API at the time above, and unchanged since 2026-11-18, the description is "For
-solo developers, not teams. Three Markdown files for Claude Code. Start each session with one
-sentence and the agent reports where your project stands. Nothing counts as verified until it
-has shown the check can fail." The site's description in `_config.yml` is "A solo methodology
-for Claude Code" on `version2` from 2026-12-01, the owner's wording, replacing "A solo vibe
-coding methodology", and it appears in the browser tab after the title. The topics, read at
-the same time, are `ai-assisted-coding`, `claude-code`, `claude-md` and `developer-workflow`.
+**Outside the repository.** The GitHub description and topics change with no commit here. On
+2026-12-01, just after the push to `main` at 18:10:30 UTC and with the owner's approval, the
+description was changed to "For solo developers, not teams. Six Markdown files for Claude
+Code, and an optional settings file. Start each session with one sentence and the agent
+reports where your project stands. Nothing counts as verified until it has shown the check
+can fail.", and read back from the API. It had said "Three Markdown files" since 2026-11-18.
+The site's description in `_config.yml` is "A solo methodology for Claude Code", the owner's
+wording from 2026-12-01, replacing "A solo vibe coding methodology", and it appears in the
+browser tab after the title. The topics, read at the time above, are `ai-assisted-coding`,
+`claude-code`, `claude-md` and `developer-workflow`. github.com/fbonds/project-kit-harness
+still lists the harness as queued in its own `NEXT.md`, and only the owner can change or
+archive it.
 
 ## Open, not blocking
 
