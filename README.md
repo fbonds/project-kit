@@ -128,8 +128,8 @@ back whole after compaction.
 **`DECISIONS.md`** holds what was decided and ruled out, with the reasons, and **`TRAPS.md`**
 what has cost time before. A session reads both at the start, after `NEXT.md`. They change
 slowly, so they are kept apart from the working state to keep each file short. `TRAPS.md`
-ships with questions to answer, and `DECISIONS.md` empty, with the rule for changing a
-decision.
+ships with questions to answer, and `DECISIONS.md` empty, with the bar an entry has to clear
+and the rule for changing a decision.
 
 **`.claude/settings.json`** is optional, and is the one part that does not depend on the
 agent choosing to comply. Its deny rules block `git push`, `git add -A`, `git add --all`,
@@ -374,6 +374,12 @@ questions. Fetched on 2026-11-25.
 asking one question at a time, then plans from it. `HOWTOBUILD.md` takes the one question at
 a time. Fetched on 2026-11-25.
 
+**Matt Pocock, skills repository.** Its [ADR format][pocock-adr] records a decision only
+when it would be costly to undo, would puzzle a later reader, and came from a choice between
+real alternatives. The template's `DECISIONS.md` took the idea of a bar from it. Its own test
+is what a later session would get wrong without the entry, so that a cheap option the owner
+rejected still goes in. Fetched on 2026-12-01, and the link is pinned to the commit read.
+
 [sp-verify]: https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md
 [sp-tdd]: https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md
 [cline]: https://docs.cline.bot/best-practices/memory-bank
@@ -384,6 +390,7 @@ a time. Fetched on 2026-11-25.
 [kiro-bug]: https://kiro.dev/docs/specs/bugfix-specs/
 [bmad]: https://docs.bmad-method.org/start/how-bmad-works/
 [harper]: https://harper.blog/2025/02/16/my-llm-codegen-workflow-atm/
+[pocock-adr]: https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/domain-modeling/ADR-FORMAT.md
 
 ## License
 

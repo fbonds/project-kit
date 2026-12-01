@@ -104,13 +104,15 @@ their date.
     for Claude Code, unless the owner uses a second tool.
 17. Personal preferences may belong in `CLAUDE.local.md`, kept out of git (found 2026-11-23).
     The report marks this as its own inference. The owner decides.
-18. No bar for what enters `DECISIONS.md` (found 2026-12-01). Gaps 18 to 21 come from Matt
-    Pocock's skills repository, github.com/mattpocock/skills, read at `fe3b143` on
-    2026-12-01 and not added to the research record. The template says what an entry holds
-    and how it leaves, not what qualifies. That repository records a decision only when it
-    is hard to reverse, surprising without context, and the result of a real trade-off.
-    This repository's `DECISIONS.md` was cut on 2026-11-23 and 2026-11-25 to stay under
-    5,000 tokens.
+18. No bar for what enters `DECISIONS.md` (found 2026-12-01, closed 2026-12-01). Gaps 18 to
+    21 come from Matt Pocock's skills repository, github.com/mattpocock/skills, read at
+    `fe3b143` on 2026-12-01 and not added to the research record. The template said what an
+    entry holds and how it leaves, not what qualifies. That repository records a decision
+    only when it is hard to reverse, surprising without context, and the result of a real
+    trade-off. `template/DECISIONS.md` now has a bar of its own: an entry goes in when a
+    later session would otherwise pitch a rejected option again, undo something deliberate,
+    or break a constraint the files do not show. The Decided entry says why Pocock's bar was
+    not taken as written. Not done: checking this repository's own entries against the bar.
 19. The interview asks one question at a time (found 2026-12-01). `HOWTOBUILD.md` says why:
     each answer is about one thing, and the next question builds on it. That repository's
     `grilling` skill asks, in each round, every question whose prerequisites are settled,

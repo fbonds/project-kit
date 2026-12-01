@@ -190,3 +190,12 @@ re-read the three state files when the session was compacted, and a PreCompact h
 summary what to keep. A Stop hook for "save state" was rejected, because it fires every turn
 and the tree is often dirty while a diff waits for approval. SessionEnd was rejected, because
 Claude never sees its output.
+
+**`DECISIONS.md` has a bar for what goes in** (2026-12-01, owner's decision). The template
+says an entry goes in when a later session, without it, would pitch a rejected option again,
+undo something deliberate, or break a constraint the files do not show, and that anything
+the owner said not to do always goes in. The bar in Matt Pocock's ADR format, that a
+decision be costly to undo, puzzling to a later reader and a choice between real
+alternatives, was not taken as written: it leaves out cheap rejected options, and keeping
+those from being pitched again is what this file is for. This file's own entries have not
+been checked against the bar.
