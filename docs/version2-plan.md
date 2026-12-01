@@ -85,9 +85,11 @@ their date.
     then. The README's settings paragraph now says no hook runs until the dialog has been
     accepted (`f991e94`). Untested: no hook was run in a folder whose dialog had not been
     accepted.
-12. Nothing checks that the instruction files loaded (found 2026-11-23). The kit asks Claude
-    to say it has read `NEXT.md`, which is a claim. `/context all` lists the memory files
-    that loaded, and the owner can run it.
+12. Nothing checks that the instruction files loaded (found 2026-11-23, closed 2026-12-01).
+    The kit asks Claude to say it has read `NEXT.md`, which is a claim. `/context all` lists
+    the memory files that loaded, and the owner can run it. The README's How to use it now
+    gives that check, with how it failed on 2026-12-01: a session started one folder above
+    its files listed only `~/.claude/CLAUDE.md`.
 13. No rule for when to start a fresh session (found 2026-11-23, partly closed 2026-11-25).
     `HOWTOBUILD.md` starts a fresh session for each build. Still open: a rule for clearing
     between unrelated tasks, or after corrections keep failing, as Anthropic's best

@@ -234,6 +234,13 @@ cp -n /path/to/project-kit/template/.claude/settings.json .claude/
 list and the hooks into it by hand. The first SessionStart hook assumes a remote named
 `origin` and a line in `NEXT.md` starting `Updated`.
 
+To check that the files load, start a session in the repo and run `/context all`. Under
+Memory files it lists each `CLAUDE.md` it loaded, with its size. If the repo's `CLAUDE.md` is
+not on the list, the session has not loaded the kit. On 2026-12-01 that happened when a
+session meant for a folder of copied files was started one folder above it, and the list held
+only `~/.claude/CLAUDE.md`. A session saying it has read `NEXT.md` is its own claim. Its
+first tool call shows whether it opened the file.
+
 Start every session by telling it to read `CLAUDE.md` and comply. Claude Code loads
 `CLAUDE.md` into every session by itself, but a session can still start work without reading
 `NEXT.md` first or saying that it has, and the instruction is what makes it do both. End
