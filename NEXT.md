@@ -21,7 +21,7 @@ template.** To use the kit in another repo, copy the files in `template/`.
 > The end-of-session procedure is `template/HOWTOSAVESTATE.md`. Stored memories load before
 > any file and go stale the same way: check them against the repo rather than trusting them.
 
-Updated 2026-11-28. Working state for project-kit. `README.md` is the public argument and
+Updated 2026-12-01. Working state for project-kit. `README.md` is the public argument and
 the only documentation, and the GitHub Pages site renders it. `template/` is the kit
 itself. `docs/` is the record of results, indexed in `docs/README.md`. There is no design
 document. The version 2 plan is `docs/version2-plan.md`, and this file holds what is queued.
@@ -39,9 +39,7 @@ through are in `docs/version2-plan.md`, and what each source says about them is 
 `docs/research-2026-11-23-sources.md`.
 
 Closed on 2026-11-24: gaps 6, 8 and 10. The plan says what each changed and what is still
-untested. `DECISIONS.md` and `TRAPS.md` measured 4.8k and 4k tokens at `9d524e0` and have
-not been measured since. On 2026-11-24 they were 2,135 and 2,272 words, against 2,294 and
-2,078 then.
+untested.
 
 Closed on 2026-11-25: gaps 1 and 15, with gaps 3, 13 and 14 partly closed, by
 `template/HOWTOBUILD.md` (`094b894`) and its Prior art credits (`c45bb4c`). The plan says
@@ -54,9 +52,17 @@ scratch repository at `~/hooktest-scratch/work`, and the README records the resu
 (`7369b42`). The plan says what each gap still leaves untested, and gap 10 now records that
 the SessionStart hook with no matcher also ran after compaction.
 
-Still to do: deleting `~/hooktest-scratch`, which is outside the repository and holds only
-`origin.git` and `work`. The remaining open gaps are in the plan, and none is started.
-Gaps 18 to 21 were added on 2026-12-01, from github.com/mattpocock/skills read at `fe3b143`.
+On 2026-12-01: gaps 18 to 21 were added from github.com/mattpocock/skills, read at
+`fe3b143`. Gap 4 closed (`2a9ac04`): the README's opening no longer says code need not be
+read. Gap 18 closed (`d305b6a`): `template/DECISIONS.md` has a bar for what goes in. Gap 22
+was added and closed (`01cc112`): `template/TRAPS.md` says when a trap leaves. All 27 traps
+here were checked against that rule the same day and none qualified (`761e667`). Two long
+Decided entries were shortened to make room (`0573efd`). `~/hooktest-scratch` was deleted.
+
+**Next, in the order the owner accepted on 2026-12-01:** 16, 17, 19, 12, 14, 13, 20, 3, 7,
+21, 5. Each gap is shown as a diff and waits for approval. Gap 16 may close as already
+covered by the Decided entry "The kit stays written for Claude Code". Gaps 17 and 19 are the
+owner's to decide. Gap 21 waits on gap 5, which is the harness and is not built.
 
 ## Queued, unscheduled, and not to be started unprompted
 
@@ -86,28 +92,28 @@ GitHub on 2026-11-06 at `ae35382`, when nothing there was built and no session h
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-11-28 19:15 UTC, re-checked against the remote at that time.
+As of 2026-12-01 17:24 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
 fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
 stale. Snapshot, not to be trusted: GitHub had `main` at `2f30d9f` and `version2` at
-`d6baff8`. Unpushed on `version2`: the commit carrying this sentence. The owner pushes, so
+`761e667`. Unpushed on `version2`: the commit carrying this sentence. The owner pushes, so
 this moves with no commit here to record it. A commit ID written into this file is the ID at
 the time of writing, and a rebase replaces it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published, and
 `version2` is not published by the site. Last published: `2f30d9f`, pushed to `main` at
-23:01:51 UTC on 2026-11-21. The last push to `version2` was `d6baff8` at 13:56:34 UTC on
-2026-11-28. Both read from the activity log, and the IDs from `git ls-remote`. No tags, no
+23:01:51 UTC on 2026-11-21. The last push to `version2` was `761e667` at 17:23:29 UTC on
+2026-12-01. Both read from the activity log, and the IDs from `git ls-remote`. No tags, no
 GitHub releases, no issues and no pull requests, each read at the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
 Its latest build was `built` on `2f30d9f` at 23:02:25 UTC on 2026-11-21, read from the Pages
 API at the time above. Every commit from `23edcce` to `2f30d9f` changed only this file, which
 the site excludes, so the README it renders is the one in `6ab6386`. The page itself was not
-fetched at any save from 2026-11-18 to 2026-11-28.
+fetched at any save from 2026-11-18 to 2026-12-01.
 On 2026-11-12 at 23:44 UTC the page, fetched with a cache buster, had the README's 10
 headings in order, all 6 of its links, and the same 3,129 words with none differing; a
 planted change to one word was reported as a difference. Excluded files returned 404 on
@@ -127,9 +133,13 @@ title. The topics, read at the same time, are `ai-assisted-coding`, `claude-code
 
 ## Open, not blocking
 
-**`TRAPS.md` is near its limit.** It was 2,478 words on 2026-11-28, and at the 2.0 to 2.2
-tokens per word measured for root files that is about 5,000 tokens. It has not been measured
-since `9d524e0`. Measure it with `/context` before adding another trap.
+**`TRAPS.md` and `DECISIONS.md` are near their limit.** On 2026-12-01, `/context` in a new
+folder under the home directory measured `TRAPS.md` at 4.9k tokens for 2,478 words,
+`DECISIONS.md` at 4.8k for 2,279 words, and this file at 3.5k for 1,563 words. A session
+started from the home directory itself loaded none of the copies, and `! pwd` showed why.
+`DECISIONS.md` was then shortened to 2,239 words, not measured since. No trap qualifies to
+leave `TRAPS.md`, so the next trap will push it past 5,000. The second part of the rule in
+the Decided entry then lets a trap be cut to its "Recognise it" line.
 
 **Raised by the review, not decided:** whether the memory rule should generalise to any
 external context, whether rule 10 belongs in a separate operating-policy section, and whether
