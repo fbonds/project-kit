@@ -99,9 +99,11 @@ their date.
 15. No independent review step (found 2026-11-23, closed 2026-11-25). `HOWTOBUILD.md` has
     a second session or a subagent review multi-task work against its spec, for
     correctness only. Untested.
-16. The kit is written for `CLAUDE.md` only (found 2026-11-23). Claude Code can read
-    `AGENTS.md` as project instructions. Low priority, since Decided keeps the kit written
-    for Claude Code, unless the owner uses a second tool.
+16. The kit is written for `CLAUDE.md` only (found 2026-11-23, closed 2026-12-01 as already
+    decided). Claude Code can read `AGENTS.md` as project instructions. The Decided entry
+    "The kit stays written for Claude Code" covers this, and the README's How to use it
+    says what to rename for an agent that reads another file (`973cf51`). Reopen it if the
+    owner starts using a second tool.
 17. Personal preferences may belong in `CLAUDE.local.md`, kept out of git (found 2026-11-23).
     The report marks this as its own inference. The owner decides.
 18. No bar for what enters `DECISIONS.md` (found 2026-12-01, closed 2026-12-01). Gaps 18 to
