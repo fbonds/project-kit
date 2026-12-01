@@ -32,12 +32,14 @@ their date.
    records (`7369b42`).
 3. The examples come from one project's release engineering, and the Traps questions, now in
    `template/TRAPS.md`, ask only about publishing: dashboards, registries, caches (partly
-   closed 2026-11-25). `HOWTOBUILD.md` covers a fix that passes its own check and breaks
-   something else, by asking every spec and small fix what must not change. Still open: a
-   Traps question for a feature that works only with the developer's data, and examples
-   from outside release engineering. The original gap also said a new builder may not
-   recognise the release examples. That part was written for a reader who does not build,
-   and is dropped.
+   closed 2026-11-25, closed 2026-12-01). `HOWTOBUILD.md` covers a fix that passes its own
+   check and breaks something else, by asking every spec and small fix what must not change.
+   `template/TRAPS.md` now asks which feature works only with what is on the developer's
+   machine, and which code misleads. Examples from outside release engineering were not
+   added: the template asks each project to replace the examples with its own failures, and
+   an invented one would carry no failure behind it. The original gap also said a new builder
+   may not recognise the release examples. That part was written for a reader who does not
+   build, and is dropped.
 4. The gap that approving a diff is a formality is dropped, because it was written for a
    reader who does not read diffs (closed 2026-12-01). What stayed was the tension it found:
    rule 10 asks for diff approval, and the README said "You can audit your agent without

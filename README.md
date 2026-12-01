@@ -338,9 +338,9 @@ check fresh and state the result with the evidence attached, and it lists the sh
 excuses it rejects. The report shape in `template/CLAUDE.md` keeps that requirement and adds
 what was broken, the path, the artifact and what was not checked. The shortcut list was the
 example for seeding Traps with generic questions, and the questions themselves are the kit's
-own. Its [test-driven development skill][sp-tdd] requires watching a test fail before writing
-the code. Rule 1 applies the same step beyond unit tests, as the paragraph after the ten
-standards says.
+own, apart from the one on misleading code that the Anthropic entry credits. Its [test-driven
+development skill][sp-tdd] requires watching a test fail before writing the code. Rule 1
+applies the same step beyond unit tests, as the paragraph after the ten standards says.
 
 **Cline's Memory Bank.** The [page][cline] splits a project's state into files by purpose,
 with one that changes most often. The kit now does the same: `NEXT.md` holds what changes
@@ -368,7 +368,8 @@ fresh session. It starts a bug fix from a failing test that reproduces the bug, 
 second agent review the diff against the spec, warning that a reviewer asked for problems
 always finds some. `HOWTOBUILD.md` takes that sequence. Fetched on 2026-11-25. Fetched again
 on 2026-12-01, it also clears the session between unrelated tasks and after two failed
-corrections, which How to use it takes, adding a save first.
+corrections, which How to use it takes, adding a save first. Its list of what belongs in
+`CLAUDE.md` includes code that misleads, which `TRAPS.md` asks about.
 
 **GitHub Spec Kit, "Specification-Driven Development".** The [guide][speckit] has tests
 confirmed failing before any implementation, and marks what a spec leaves unsettled as

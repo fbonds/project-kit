@@ -20,3 +20,7 @@ yet" if you cannot tell. Do not delete one. Specific traps go below them.
 - Which listing shows the published state and hides the pending one?
 - Which registry reports metadata that differs from the artifact?
 - Which cache can serve an old copy?
+- Which feature works only with what is on this machine: a seeded database, a local file,
+  a signed-in account?
+- Which code here misleads: an old pattern new code must not copy, or a directory that
+  looks unused and is not?
