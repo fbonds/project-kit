@@ -129,3 +129,8 @@ their date.
     prohibition makes the forbidden behaviour more available, and to state the behaviour
     wanted instead, keeping a prohibition only for a hard guardrail and pairing it with the
     positive. That is the skill author's claim, and untested here.
+22. `TRAPS.md` had no way for an entry to leave (found 2026-12-01, closed 2026-12-01). On
+    2026-12-01 `/context` measured this repository's `TRAPS.md` at 4.9k tokens and
+    `DECISIONS.md` at 4.8k, against the 5,000 that Claude Code brings back in full after
+    compaction. `template/TRAPS.md` now says when a trap leaves, as the Decided entry
+    records.

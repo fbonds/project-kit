@@ -128,8 +128,8 @@ back whole after compaction.
 **`DECISIONS.md`** holds what was decided and ruled out, with the reasons, and **`TRAPS.md`**
 what has cost time before. A session reads both at the start, after `NEXT.md`. They change
 slowly, so they are kept apart from the working state to keep each file short. `TRAPS.md`
-ships with questions to answer, and `DECISIONS.md` empty, with the bar an entry has to clear
-and the rule for changing a decision.
+ships with questions to answer and the rule for when a trap leaves, and `DECISIONS.md`
+empty, with the bar an entry has to clear and the rule for changing a decision.
 
 **`.claude/settings.json`** is optional, and is the one part that does not depend on the
 agent choosing to comply. Its deny rules block `git push`, `git add -A`, `git add --all`,

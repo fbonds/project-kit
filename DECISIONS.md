@@ -190,3 +190,11 @@ decision be costly to undo, puzzling to a later reader and a choice between real
 alternatives, was not taken as written: it leaves out cheap rejected options, and keeping
 those from being pitched again is what this file is for. This file's own entries have not
 been checked against the bar.
+
+**A trap leaves `TRAPS.md` when it can no longer bite** (2026-12-01, owner's decision). The
+template deletes a trap that a hook, a script or a test now stops, or whose tool or setup is
+gone, with the commit naming both. Past 2,000 words, a trap whose story another file records
+may be cut to its "Recognise it" line and a pointer. Deleting a trap because it has not
+bitten in a while was rejected: it would delete the rare, expensive ones the file is for.
+This repository's `TRAPS.md` takes the same rule, with its 5,000-token limit in place of the
+word count. No trap here has been checked against it.
