@@ -10,14 +10,9 @@ file" means `NEXT.md`.
 **Superseded entries leave this file, from 2026-11-23** (owner's decision). An entry in
 force is not rewritten. To change a decision, get the owner's approval, then add a new entry
 with its date, its reasoning and what it replaces, and delete the entry it replaces in the
-same commit. The git history keeps the old text. This replaces the rule from 2026-11-06 that
-entries were never rewritten and a replaced one stayed with a line saying what replaced it.
-This file outgrew that rule: on 2026-11-23 it measured 4.8k tokens, near the 5,000 that
-Claude Code brings back in full after compaction. That rule and the three entries it had
-kept as replaced were removed on 2026-11-23, and the file as it stood before is
-`git show 6d50128:DECISIONS.md`. An entry still here that names a removed one is left as
-written. `template/DECISIONS.md` carries the same rule since `127e5fc`. This replaces the
-first version of this entry, which said `template/NEXT.md` still carried the old rule.
+same commit. The git history keeps the old text. An entry still here that names a removed
+one is left as written. `template/DECISIONS.md` carries the same rule. Shortened on
+2026-12-01 to make room here. The longer entry is in `git show d305b6a:DECISIONS.md`.
 
 **The review's model and vendor are not named in the prose**, because naming them turns a
 methodology note into a model comparison. That is a scope, not anonymity: the stripped
@@ -111,15 +106,11 @@ text of its own. A relative link was rejected: when the page is framed, the scri
 link would open the repository inside the frame.
 
 **A five-item proposal from a benchmark article was not taken** (2026-11-18, owner's
-decision). On 2026-11-18 the owner pasted a proposal prompted by a Surge AI benchmark of
-coding-agent harnesses: amend rule 4 to cover who sees a change and when, make rule 1
-re-run the original reproduction for a fix, add guidance on thinking effort, write a
-four-arm evaluation plan in `docs/`, and queue a word budget for a filled-in `NEXT.md`. A
-session checked it against this file and found four conflicts: naming the source in the
-template reverses "Credit lives in the README only", a borrowed failure on rule 4 breaks the
-README's "Eight of the ten", a change to rule 1 runs into the open question on its scoping,
-and an evaluation plan here would be a second copy of the harness design. The owner then
-said not to do any of it and to forget the article. Nothing was written.
+decision). It would have amended rules 1 and 4, added guidance on thinking effort, written
+an evaluation plan in `docs/`, and queued a word budget for `NEXT.md`. Four of the five
+conflicted with something already decided, published or open, and the owner said not to do
+any of it and to forget the article. Shortened on 2026-12-01 to make room here. The longer
+entry is in `git show d305b6a:DECISIONS.md`.
 
 **The template takes the same shape as this repository** (2026-11-23, owner's decision).
 It has five Markdown files. `CLAUDE.md` carries the ten standards in full, replacing its
