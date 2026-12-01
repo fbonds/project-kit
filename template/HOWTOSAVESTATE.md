@@ -112,6 +112,9 @@ What `NEXT.md`, `DECISIONS.md` and `TRAPS.md` have to contain between them:
   proposal goes in its own file under `docs/`, indexed wherever `docs/` is indexed. A
   pointer to a chat log is worth nothing to the session that reads this next.
 - **Approved wording, verbatim.** Not a summary of it.
+- **Anything assumed rather than settled, on a line starting `Open:`**, saying what was
+  assumed and who can settle it. A later session treats whatever is written as settled, so
+  an unmarked guess becomes a decision nobody made.
 - **Traps**, in `TRAPS.md`: anything that cost time once and would cost it again. Add one the
   same session it bites, while the detail is still exact.
 - **What not to start unprompted**, where that was said.

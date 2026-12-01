@@ -95,9 +95,9 @@ their date.
     between unrelated tasks, or after corrections keep failing, as Anthropic's best
     practices advise.
 14. No marker for an assumption written into a file (found 2026-11-23, partly closed
-    2026-11-25). A spec under `HOWTOBUILD.md` marks what is unsettled with `Open:` lines.
-    Still open: a marker for the same thing in `NEXT.md`, `DECISIONS.md` and other saved
-    files.
+    2026-11-25, closed 2026-12-01). A spec under `HOWTOBUILD.md` marks what is unsettled
+    with `Open:` lines. Step 2 of `HOWTOSAVESTATE.md` now asks for the same marker on
+    anything assumed rather than settled in the state files.
 15. No independent review step (found 2026-11-23, closed 2026-11-25). `HOWTOBUILD.md` has
     a second session or a subagent review multi-task work against its spec, for
     correctness only. Untested.
