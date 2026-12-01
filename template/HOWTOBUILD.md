@@ -58,10 +58,17 @@ is still shown failing first.
 
 ## 5. Review
 
-For work with more than one task, a second session or a subagent reviews the finished diff
-against the spec before it is called done. A reviewer that has not seen the reasoning reads
-what was built rather than what was meant. Ask it to report gaps that affect correctness and
-to skip style, because a reviewer asked to find problems will always find some.
+For work with more than one task, two reviewers read the finished diff before it is called
+done, each in a second session or a subagent of its own. A reviewer that has not seen the
+reasoning reads what was built rather than what was meant.
+
+- **Against the spec:** gaps that affect correctness. Ask it to skip style, because a
+  reviewer asked to find problems will always find some.
+- **Against the standards:** each place the diff, its commit messages or the build's reports
+  break one of the ten standards or the Writing section in `CLAUDE.md`, citing the rule.
+
+Read the two reports apart. Merged, one can hide the other: code can do what the spec asked
+and still report a check that was never shown failing.
 
 ## 6. Done
 

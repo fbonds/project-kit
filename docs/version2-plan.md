@@ -100,7 +100,7 @@ their date.
     anything assumed rather than settled in the state files.
 15. No independent review step (found 2026-11-23, closed 2026-11-25). `HOWTOBUILD.md` has
     a second session or a subagent review multi-task work against its spec, for
-    correctness only. Untested.
+    correctness. Untested. Gap 20 added a second review, against the standards.
 16. The kit is written for `CLAUDE.md` only (found 2026-11-23, closed 2026-12-01 as already
     decided). Claude Code can read `AGENTS.md` as project instructions. The Decided entry
     "The kit stays written for Claude Code" covers this, and the README's How to use it
@@ -128,12 +128,12 @@ their date.
     keep one question at a time and take the other two: each question now carries a
     recommended answer, and the agent looks up what it can. Rounds of several questions
     were not taken.
-20. No reviewer checks the diff against the ten standards (found 2026-12-01).
-    `HOWTOBUILD.md` asks its reviewer for gaps that affect correctness against the spec,
-    and to skip style. That repository's `code-review` skill runs two reviewers in separate
-    fresh subagents, one against the spec and one against the repository's written
+20. No reviewer checks the diff against the ten standards (found 2026-12-01, closed
+    2026-12-01). `HOWTOBUILD.md` asked its reviewer for gaps that affect correctness against
+    the spec, and to skip style. That repository's `code-review` skill runs two reviewers in
+    separate fresh subagents, one against the spec and one against the repository's written
     standards, and reports them side by side without merging, because a change can pass one
-    and fail the other.
+    and fail the other. `HOWTOBUILD.md` now has both reviews, read apart. Untested.
 21. Three of the ten standards are headed as prohibitions (found 2026-12-01): rules 1, 2 and
     8 in `template/CLAUDE.md`. That repository's `writing-for-agents` skill says a
     prohibition makes the forbidden behaviour more available, and to state the behaviour
