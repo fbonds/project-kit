@@ -197,4 +197,4 @@ gone, with the commit naming both. Past 2,000 words, a trap whose story another 
 may be cut to its "Recognise it" line and a pointer. Deleting a trap because it has not
 bitten in a while was rejected: it would delete the rare, expensive ones the file is for.
 This repository's `TRAPS.md` takes the same rule, with its 5,000-token limit in place of the
-word count. No trap here has been checked against it.
+word count. Checked on 2026-12-01: none qualified.
