@@ -113,12 +113,12 @@ day; no session here viewed it.
 
 **Outside the repository.** The GitHub description and topics change with no commit here.
 Read from the API at the time above, and unchanged since 2026-11-18, the description is "For
-solo developers, not teams. Three Markdown files for Claude Code. Start each session with
-one sentence and the agent reports where your project stands. Nothing counts as verified
-until it has shown the check can fail." The site's description in `_config.yml` is "A solo
-vibe coding methodology", the owner's wording, and it appears in the browser tab after the
-title. The topics, read at the same time, are `ai-assisted-coding`, `claude-code`,
-`claude-md` and `developer-workflow`.
+solo developers, not teams. Three Markdown files for Claude Code. Start each session with one
+sentence and the agent reports where your project stands. Nothing counts as verified until it
+has shown the check can fail." The site's description in `_config.yml` is "A solo methodology
+for Claude Code" on `version2` from 2026-12-01, the owner's wording, replacing "A solo vibe
+coding methodology", and it appears in the browser tab after the title. The topics, read at
+the same time, are `ai-assisted-coding`, `claude-code`, `claude-md` and `developer-workflow`.
 
 ## Open, not blocking
 
