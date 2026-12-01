@@ -33,14 +33,16 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-Nothing. Version 2 is finished and published. It was worked on the `version2` branch from
-2026-11-21, under the Decided entry "project-kit is the owner's personal methodology", and
-every one of the 22 gaps in `docs/version2-plan.md` is closed or marked not taken. What each
-source says is in `docs/research-2026-11-23-sources.md`. The owner merged it into `main` on
-2026-12-01 as a fast-forward from `2f30d9f` to `e6044f6`, with no merge commit, and pushed
-it. The plan says what each gap still leaves untested, and `HOWTOBUILD.md` has not been used
-on real work. The owner now uses the kit on real work and tests it by hand, as Decided
-records.
+**The first session sets up the kit**, on the branch `setup-prompt` from 2026-12-01, under
+the Decided entry of that name. Not merged, and no session has run the setup yet.
+
+Version 2 is finished and published. It was worked on the `version2` branch from 2026-11-21,
+under the Decided entry "project-kit is the owner's personal methodology", and every one of
+the 22 gaps in `docs/version2-plan.md` is closed or marked not taken. What each source says
+is in `docs/research-2026-11-23-sources.md`. The owner merged it into `main` on 2026-12-01 as
+a fast-forward from `2f30d9f` to `e6044f6`, with no merge commit, and pushed it. The plan
+says what each gap still leaves untested, and `HOWTOBUILD.md` has not been used on real work.
+The owner now uses the kit on real work and tests it by hand, as Decided records.
 
 ## Queued, unscheduled, and not to be started unprompted
 

@@ -94,14 +94,16 @@ reads as taste and gets dropped the first time it is inconvenient.
 Six files, in `template/`, and an optional seventh.
 
 **`CLAUDE.md`** is read at the start of every session without being asked, which makes it the
-only reliable place to put anything. It says to read the state file first and report what it
-found, to treat its facts as dated, and to read the state file again after the conversation
-is compacted, because Claude Code re-injects `CLAUDE.md` then and not the state file. It then
-holds the ten standards in full, each with its reason. Next is a short shape for reporting a
-check. Below that sit the working rules: how to work, confirm which repo you are in before
-acting, do not guess, and do not start queued work unprompted. The writing section comes
-last, so it can be deleted without taking anything else with it. The writing rules are
-preferences rather than checks, which is why they are kept out of the standards.
+only reliable place to put anything. Until the placeholders are filled in, it opens with a
+paragraph that has the first session set up the kit, and deletes itself when setup is done.
+It says to read the state file first and report what it found, to treat its facts as dated,
+and to read the state file again after the conversation is compacted, because Claude Code
+re-injects `CLAUDE.md` then and not the state file. It then holds the ten standards in full,
+each with its reason. Next is a short shape for reporting a check. Below that sit the working
+rules: how to work, confirm which repo you are in before acting, do not guess, and do not
+start queued work unprompted. The writing section comes last, so it can be deleted without
+taking anything else with it. The writing rules are preferences rather than checks, which is
+why they are kept out of the standards.
 
 **`HOWTOSAVESTATE.md`** is the end-of-session procedure. Check the external world now and
 record each fact with its date and method. Write it into the state file. Check stored
@@ -205,24 +207,32 @@ cp /path/to/project-kit/template/HOWTOBUILD.md .
 cp /path/to/project-kit/template/NEXT.md .
 cp /path/to/project-kit/template/DECISIONS.md .
 cp /path/to/project-kit/template/TRAPS.md .
-grep -n 'PROJECT\|YYYY-MM-DD' CLAUDE.md HOWTOSAVESTATE.md HOWTOBUILD.md \
-  NEXT.md DECISIONS.md TRAPS.md
 git add CLAUDE.md HOWTOSAVESTATE.md HOWTOBUILD.md NEXT.md DECISIONS.md TRAPS.md
 git diff --cached --stat
 git commit -m 'Add the working-state files'
 ```
 
-The `grep` prints every line holding a placeholder: `PROJECT`, `PROJECT_OWNER`,
-`PROJECT_TEST_COMMAND` or `YYYY-MM-DD`, where the first pattern also matches the second and
-third. Fill each one in. Two more fill-ins carry no placeholder: the commented line at the
-top of `NEXT.md` that reads "add the command that checks what this project publishes or
-deploys", and the commands for the same thing in `HOWTOSAVESTATE.md`. Until the first is
-filled, the staleness warning has nothing behind it.
+Then start a session in the repo and tell it to read `CLAUDE.md` and comply. While any
+placeholder is left, the first paragraph of `CLAUDE.md` has the session set up the kit before
+anything else. It works out what it can from the repo, such as the project's name, the owner
+from `git config user.name`, the test command from the build files and today's date, and puts
+each value to you one at a time with its recommended answer. That covers the placeholders
+`PROJECT`, `PROJECT_OWNER`, `PROJECT_TEST_COMMAND` and `YYYY-MM-DD`, and the fill-ins that
+carry none: the command that checks what this project publishes or deploys, at the top of
+`NEXT.md` and in `HOWTOSAVESTATE.md`. It also asks which rules you will enforce, and deletes
+the rest. It shows the diff, and on approval deletes its own setup paragraph. Setup is done
+when this prints nothing:
 
-Run the `grep` before filling anything in. If it prints nothing for `CLAUDE.md`, `NEXT.md`,
-`DECISIONS.md` or `TRAPS.md`, you copied this repository's own working files from its root
-instead of the ones in `template/`. Those root files are the kit applied to this repository,
-a small documentation project, and they are the only worked example here.
+```
+grep -n 'PROJECT\|YYYY-MM-DD' CLAUDE.md HOWTOSAVESTATE.md HOWTOBUILD.md \
+  NEXT.md DECISIONS.md TRAPS.md
+```
+
+Run the same grep once before that first session. If it prints nothing for `CLAUDE.md`,
+`NEXT.md`, `DECISIONS.md` or `TRAPS.md`, you copied this repository's own working files from
+its root instead of the ones in `template/`. Those root files are the kit applied to this
+repository, a small documentation project, and they are the only worked example here. No
+session has run this setup yet, so whether it does all of the above is untested.
 
 The optional settings file goes in `.claude/`:
 

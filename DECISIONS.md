@@ -191,3 +191,10 @@ attested cold-session runs still get no run lines, because the owner has no date
 repositories or details for them, and claim-review stays out of the README. This replaces the
 2026-11-06 entry on the attested runs, which said what one commit would do when harness
 results existed.
+
+**The first session sets up the kit** (2026-12-01, owner's decision). `template/CLAUDE.md`
+opens with a paragraph that, while the setup grep prints anything, has the session work out
+each value it can, put each one to the owner with a recommended answer, and delete the
+paragraph on approval. It replaces filling in by hand from the grep's output, and the HTML
+comment that asked for it, which Claude Code strips. A setup script was not chosen, because
+the agent can look up the values and ask about the fill-ins the grep cannot see.

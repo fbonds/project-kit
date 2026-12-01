@@ -1,8 +1,17 @@
 # Working in this repo
 
-<!-- Fill in PROJECT, and delete any line below that is not true here. Everything left
-     should be something you would enforce, because a rule nobody enforces teaches the
-     next reader that the rest are optional too. -->
+**First session: set up the kit.** While `grep -n 'PROJECT\|YYYY-MM-DD' CLAUDE.md
+HOWTOSAVESTATE.md HOWTOBUILD.md NEXT.md DECISIONS.md TRAPS.md` prints anything, setup comes
+before any other work. Work out what you can from the repo: the project's name from the
+folder or the remote, the owner from `git config user.name`, the test command from the build
+files, and today's date. Then put each placeholder to the owner one at a time, with your
+recommended answer worded so that "yes" accepts it. Ask the same way for the fill-ins that
+carry no placeholder: the command that checks what this project publishes or deploys, at the
+top of `NEXT.md` and in step 1 of `HOWTOSAVESTATE.md`, and the project's own files in that
+file's list. Ask whether each rule in this file is one the owner will enforce here, and
+delete the ones they will not, because a rule nobody enforces teaches the next reader that
+the rest are optional too. Show the diff, and on approval delete this paragraph, which the
+grep also matches. Setup is done when the grep prints nothing.
 
 **Read `NEXT.md` first, and say that you have.** It is the working state: what shipped, what
 is in flight, what is queued. Then read `DECISIONS.md`, what was decided and ruled out, and
