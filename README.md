@@ -256,6 +256,17 @@ Start a fresh session between unrelated tasks, and after two corrections on the 
 have not taken, rather than trying a third. Save state first, so the new session starts from
 the files and not from a conversation full of the approach that failed.
 
+Claude Code has features of its own that the kit uses or leaves alone. Plan mode holds edits
+until a plan is approved, except in a terminal session where bypass permissions are
+available, and `HOWTOBUILD.md` uses it for approving a spec. `/rewind` undoes a change inside
+a session, but files changed only by shell commands are not tracked, and commits stay the
+record. Sessions start in auto mode, where a classifier judges each action, and the settings
+file's deny rules hold in every mode, auto included. The sandbox is off by default and covers
+shell commands only, and the kit takes no position on it. Auto memory is on by default and
+skips what the `CLAUDE.md` files already say. `NEXT.md` is not one of them, so a decision may
+be stored in both, and rule 9 and step 3 of `HOWTOSAVESTATE.md` are the check on that. Each
+of these was read from Claude Code's documentation on 2026-12-01.
+
 Delete any rule you will not enforce. A rule nobody enforces teaches the next reader that the
 rest are optional. Leave the gap in the numbering rather than closing it, so rule 7 still
 means rule 7 when someone names it across projects.

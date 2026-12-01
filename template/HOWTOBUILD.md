@@ -38,8 +38,9 @@ for it wherever `docs/` is indexed. It holds:
 ## 3. Approval
 
 The owner approves the spec before any code is written. This is rule 4 applied to a whole
-piece of work. Plan mode in Claude Code holds edits until a plan is approved, and can carry
-this step. Every `Open:` line is answered, or moved out of scope, before approval.
+piece of work. Plan mode in Claude Code holds edits until a plan is approved, except in a
+terminal session where bypass permissions are available, and can carry this step. Every
+`Open:` line is answered, or moved out of scope, before approval.
 
 ## 4. Build
 

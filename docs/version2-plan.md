@@ -62,9 +62,14 @@ their date.
    `template/CLAUDE.md` 2.9k tokens for 1,600 words, `template/HOWTOSAVESTATE.md` 2.4k for
    1,345, and `template/NEXT.md` 898 for 475.
 7. The kit does not use what Claude Code provides: plan mode, checkpoints and `/rewind`,
-   sandboxing, and auto memory, which the kit treats only as something that goes stale.
-   Willison argues that approving every command makes an agent much less effective and that
-   the answer is a sandbox. The kit takes no position on any of these.
+   sandboxing, and auto memory, which the kit treats only as something that goes stale
+   (closed 2026-12-01). Willison argues that approving every command makes an agent much less
+   effective and that the answer is a sandbox. The five pages were re-read on 2026-12-01, and
+   the README's How to use it now says what the kit does with each, including auto mode. The
+   kit still takes no position on the sandbox: Willison's case is against approving every
+   command, and the kit's approval is of each diff, not each command. The same reading found
+   that plan mode does not hold edits in a terminal session where bypass permissions are
+   available, and `HOWTOBUILD.md` now says so.
 8. The re-check assumed `main` (found 2026-11-21, closed 2026-11-24). The re-check block,
    the Unpushed paragraph, the template's SessionStart hook, `template/NEXT.md` and
    `template/HOWTOSAVESTATE.md` all count the current branch against its upstream, and the
