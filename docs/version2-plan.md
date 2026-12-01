@@ -104,8 +104,11 @@ their date.
     "The kit stays written for Claude Code" covers this, and the README's How to use it
     says what to rename for an agent that reads another file (`973cf51`). Reopen it if the
     owner starts using a second tool.
-17. Personal preferences may belong in `CLAUDE.local.md`, kept out of git (found 2026-11-23).
-    The report marks this as its own inference. The owner decides.
+17. Personal preferences may belong in `CLAUDE.local.md`, kept out of git (found 2026-11-23,
+    closed 2026-12-01 as not taken, owner's decision). The report marks this as its own
+    inference. It keeps one person's preferences out of a file a team shares, and the kit is
+    for solo developers. Preferences that span projects go in the user's global
+    `~/.claude/CLAUDE.md`, and the template's `CLAUDE.md` holds project rules.
 18. No bar for what enters `DECISIONS.md` (found 2026-12-01, closed 2026-12-01). Gaps 18 to
     21 come from Matt Pocock's skills repository, github.com/mattpocock/skills, read at
     `fe3b143` on 2026-12-01 and not added to the research record. The template said what an
