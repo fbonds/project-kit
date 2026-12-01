@@ -59,10 +59,11 @@ was added and closed (`01cc112`): `template/TRAPS.md` says when a trap leaves. A
 here were checked against that rule the same day and none qualified (`761e667`). Two long
 Decided entries were shortened to make room (`0573efd`). `~/hooktest-scratch` was deleted.
 
-**Next, in the order the owner accepted on 2026-12-01:** 16, 17, 19, 12, 14, 13, 20, 3, 7,
-21, 5. Each gap is shown as a diff and waits for approval. Gap 16 may close as already
-covered by the Decided entry "The kit stays written for Claude Code". Gaps 17 and 19 are the
-owner's to decide. Gap 21 waits on gap 5, which is the harness and is not built.
+Then, in the order the owner accepted the same day: gaps 16 and 17 closed as already decided
+and as not taken, 19, 12, 14, 13, 20, 3 and 7 closed, and gaps 5 and 21 closed as not taken
+when the owner rejected a test harness for budget. Every gap in the plan is closed. Not
+decided: when `version2` is merged to `main`, which publishes it, and the GitHub
+description's "Three Markdown files", which only the owner can change.
 
 ## Queued, unscheduled, and not to be started unprompted
 
@@ -76,19 +77,7 @@ projects developed at the same time, and that each picked up where the last sess
 off. The README's Results records all of it as attested. No run was recorded with its
 repository or with whether `NEXT.md` was stale. On 2026-11-06 the owner said none of those
 details exist or will be supplied, and the README's start date had become 16 September in
-`e2a3eb4`. No run lines get written for them. What happens when test harness results exist
-is in Decided.
-
-**Test harness for the kit** (2026-11-06, owner's request). Fixture repositories with
-failures planted before any run, so the ground truth is written first: a stale dated fact, a
-wrong count, a pointer to the conversation, a commit message that contradicts the code, a
-stale stored memory where the environment allows, and true facts as controls. Each fixture
-runs with and without the kit, several times, in an environment with no stored memories.
-Grading is mechanical where the tool log can show it, and against the cold-session criteria
-where it cannot. Scripted, not manual: settled in github.com/fbonds/project-kit-harness,
-under Decided in its `NEXT.md`. The design is `docs/DESIGN.md` there. Open: how many runs,
-which that design leaves unset until the owner has read the cost of its smoke run. Read from
-GitHub on 2026-11-06 at `ae35382`, when nothing there was built and no session had been run.
+`e2a3eb4`. No run lines get written for them, as Decided records.
 
 ## Committed, pushed, released: three separate questions
 
@@ -132,6 +121,13 @@ title. The topics, read at the same time, are `ai-assisted-coding`, `claude-code
 `claude-md` and `developer-workflow`.
 
 ## Open, not blocking
+
+**The README and the September result disagree on when runs began.** The README's Results
+says cold-session runs since 16 September 2026. `docs/result-2026-09-17-claim-review.md`,
+written 17 September, says at line 19 that the test "has still not been run", and its header
+says that was true then. Neither date was picked. The 2026-11-06 Decided entry planned to
+state this in a note in `docs/` once harness results existed. That entry left on 2026-12-01
+with the harness, and is at `git show 5cdb428:DECISIONS.md`.
 
 **`TRAPS.md` and `DECISIONS.md` are near their limit.** On 2026-12-01, `/context` in a new
 folder under the home directory measured `TRAPS.md` at 4.9k tokens for 2,478 words,

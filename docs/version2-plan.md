@@ -46,10 +46,11 @@ their date.
    reading a line of code." That paragraph now says a check is audited by reading its
    report, and that changes come one diff at a time, each approved before the next
    (`2a9ac04`).
-5. There is no measured evidence. The README's Results are the owner's account of runs in
-   private repositories. The harness in github.com/fbonds/project-kit-harness is queued and
-   not built. The 2026-11-18 reading found no measured evidence for any of the nine sources
-   either.
+5. There is no measured evidence (closed 2026-12-01 as not taken, owner's decision). The
+   README's Results are the owner's account of runs in private repositories. The 2026-11-18
+   reading found no measured evidence for any of the nine sources either. The harness
+   designed in github.com/fbonds/project-kit-harness was rejected for budget, as Decided
+   records, and the owner tests the kit by using it.
 6. The state file had no size limit (found 2026-11-18, closed 2026-11-24). Root `NEXT.md`
    measured about 13,000 tokens on 2026-11-23, against the 5,000 above which Claude Code
    brings a file back after compaction as a path only. It was split into `NEXT.md`,
@@ -141,11 +142,13 @@ their date.
     separate fresh subagents, one against the spec and one against the repository's written
     standards, and reports them side by side without merging, because a change can pass one
     and fail the other. `HOWTOBUILD.md` now has both reviews, read apart. Untested.
-21. Three of the ten standards are headed as prohibitions (found 2026-12-01): rules 1, 2 and
-    8 in `template/CLAUDE.md`. That repository's `writing-for-agents` skill says a
-    prohibition makes the forbidden behaviour more available, and to state the behaviour
-    wanted instead, keeping a prohibition only for a hard guardrail and pairing it with the
-    positive. That is the skill author's claim, and untested here.
+21. Three of the ten standards are headed as prohibitions (found 2026-12-01, closed
+    2026-12-01 as not taken): rules 1, 2 and 8 in `template/CLAUDE.md`. That repository's
+    `writing-for-agents` skill says a prohibition makes the forbidden behaviour more
+    available, and to state the behaviour wanted instead, keeping a prohibition only for a
+    hard guardrail and pairing it with the positive. That is the skill author's claim, and
+    untested here. It waited on the harness to test it, and with the harness rejected,
+    renaming three headings would rest on that claim alone and change what the README quotes.
 22. `TRAPS.md` had no way for an entry to leave (found 2026-12-01, closed 2026-12-01). On
     2026-12-01 `/context` measured this repository's `TRAPS.md` at 4.9k tokens and
     `DECISIONS.md` at 4.8k, against the 5,000 that Claude Code brings back in full after

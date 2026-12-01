@@ -65,22 +65,6 @@ instead (`973cf51`).
 test, never run, and "What I am asking for", which invited issues and pull requests, were
 removed. The result and both reviews stay in `docs/` as the record.
 
-**The attested cold-session runs get no run lines** (2026-11-06, owner's decision). The owner
-has no dates, repositories or details for them and none will be supplied. The owner's notes
-also said the test ran twice in two repositories and that claim-review was attempted. A
-search of this repository's history that day, by commit message and by phrase in the diffs,
-found no record of either. Claim-review stays out of the README. When the first test harness
-results exist, one commit will:
-
-- move the attested paragraph from the README's Results into a dated note in `docs/`, with a
-  line in `docs/README.md`,
-- state in that note that the README says runs began 16 September and
-  `docs/result-2026-09-17-claim-review.md`, at line 26 on 2026-11-06, says none had happened
-  as of 17 September, without picking one,
-- put the harness results in Results,
-- rewrite the sentence in the README's How to use it that points at the attested runs, "The
-  cold-session runs under Results passed with both habits in place."
-
 **The README's opening speaks to the reader as a pitch** (2026-11-06, owner's decision). It
 replaces "The README speaks in the owner's first person and states the private-repository
 caveat once". The opening should make a newcomer want to try the kit and find out for
@@ -198,3 +182,12 @@ may be cut to its "Recognise it" line and a pointer. Deleting a trap because it 
 bitten in a while was rejected: it would delete the rare, expensive ones the file is for.
 This repository's `TRAPS.md` takes the same rule, with its 5,000-token limit in place of the
 word count. Checked on 2026-12-01: none qualified.
+
+**No test harness: the kit is tested by the owner's own use** (2026-12-01, owner's decision).
+A scripted harness, designed on 2026-11-06 in github.com/fbonds/project-kit-harness to run
+Claude Code with an API key, was rejected for budget: no API spend, and the owner's Max plan
+limits go to other projects. The owner uses the kit on real work and tests it by hand. The
+attested cold-session runs still get no run lines, because the owner has no dates,
+repositories or details for them, and claim-review stays out of the README. This replaces the
+2026-11-06 entry on the attested runs, which said what one commit would do when harness
+results existed.
