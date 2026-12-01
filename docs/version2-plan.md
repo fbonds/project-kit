@@ -19,13 +19,17 @@ their date.
    check shown failing, with a review for multi-task work and a lighter path for small
    fixes. The README credits its sources (`c45bb4c`). Untested: it has not been used on real
    work, so whether it helps is not known.
-2. Almost all of it is prose that Claude may decide does not apply. Anthropic's
-   best-practices page was read as saying that `CLAUDE.md` holds guidelines Claude may set
-   aside, and that what must happen every time belongs in a hook, a deny rule or a managed
-   setting. `template/.claude/settings.json` has six deny rules and one SessionStart hook.
-   Both daily habits, "Read CLAUDE.md and comply" and "save state", depend on the owner
-   typing them. Claude Code also has PreCompact, PostCompact, Stop and SessionEnd hooks, and
-   the kit uses none of them. Whether each can carry part of a habit is untested.
+2. Almost all of it was prose that Claude may decide does not apply (found 2026-11-18,
+   closed 2026-11-30). Anthropic's best-practices page was read as saying that `CLAUDE.md`
+   holds guidelines Claude may set aside, and that what must happen every time belongs in a
+   hook, a deny rule or a managed setting. Under the Decided entry "Hooks enforce only rules
+   with no exceptions" (`81796f7`), `template/.claude/settings.json` (`f991e94`) adds a
+   PreToolUse hook that blocks a push, a SessionStart hook after compaction that says to
+   re-read the three state files, and a PreCompact hook that tells the summary what to keep.
+   Stop and SessionEnd hooks were rejected for the reasons in that entry, so both daily
+   habits, "Read CLAUDE.md and comply" and "save state", still depend on the owner typing
+   them. All four hooks ran in one session on 2026-11-26 and 2026-11-27, as the README
+   records (`7369b42`).
 3. The examples come from one project's release engineering, and the Traps questions, now in
    `template/TRAPS.md`, ask only about publishing: dashboards, registries, caches (partly
    closed 2026-11-25). `HOWTOBUILD.md` covers a fix that passes its own check and breaks
@@ -61,17 +65,24 @@ their date.
    the Unpushed paragraph, the template's SessionStart hook, `template/NEXT.md` and
    `template/HOWTOSAVESTATE.md` all count the current branch against its upstream, and the
    README says so. The hook prints a line instead of a count on a branch with no upstream.
-9. The deny rules stop only the usual spelling (found 2026-11-23). The README already says
-   so, at lines 123 and 124. The permissions page adds the alternative it names: a
-   PreToolUse hook that inspects the full command text before it runs. Untested.
+9. The deny rules stop only the usual spelling (found 2026-11-23, closed 2026-11-30). The
+   README says so in How to use it. The permissions page names the alternative: a
+   PreToolUse hook that inspects the full command text before it runs. The template has one
+   (`f991e94`). It passed nine commands to block and eight to allow from three shells on
+   2026-11-25, and blocked `git -C . push origin HEAD` in a session on 2026-11-26. It misses
+   a git alias and a path in single quotes that contains a space, and the README says so.
 10. `NEXT.md` did not survive compaction the way the root `CLAUDE.md` does (found
     2026-11-23, closed 2026-11-24). `CLAUDE.md`, which Claude Code re-injects after
     compaction, now tells the session to re-read `NEXT.md` then, here and in the template,
-    and `NEXT.md` is kept under the size that comes back whole. Still untested: whether a
-    session follows that instruction, and whether the template's SessionStart hook, which
-    has no matcher, runs after compaction.
-11. Hooks do not run until the workspace trust dialog is accepted (found 2026-11-23). The
-    setup steps do not say that the SessionStart re-check is silent until then.
+    and `NEXT.md` is kept under the size that comes back whole. On 2026-11-27 the
+    template's SessionStart hook with no matcher ran after compaction, beside the one with
+    the `compact` matcher. Still untested: whether a session follows the instruction, since
+    no prompt was sent after that compaction.
+11. Hooks do not run until the workspace trust dialog is accepted (found 2026-11-23, closed
+    2026-11-30). The setup steps did not say that the SessionStart re-check is silent until
+    then. The README's settings paragraph now says no hook runs until the dialog has been
+    accepted (`f991e94`). Untested: no hook was run in a folder whose dialog had not been
+    accepted.
 12. Nothing checks that the instruction files loaded (found 2026-11-23). The kit asks Claude
     to say it has read `NEXT.md`, which is a claim. `/context all` lists the memory files
     that loaded, and the owner can run it.

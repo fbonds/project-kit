@@ -47,35 +47,15 @@ Closed on 2026-11-25: gaps 1 and 15, with gaps 3, 13 and 14 partly closed, by
 `template/HOWTOBUILD.md` (`094b894`) and its Prior art credits (`c45bb4c`). The plan says
 what each still lacks. `HOWTOBUILD.md` has not been used on real work.
 
-In progress since 2026-11-25: gap 2, with gaps 9 and 11. The design is the Decided entry
-"Hooks enforce only rules with no exceptions" (`81796f7`), and `f991e94` added the hooks to
-`template/.claude/settings.json` with the README's description. The owner ran them in a real
-session on 2026-11-26, in a scratch repository at `~/hooktest-scratch/work` whose `origin` is
-the bare repository beside it. Step 1 passed: the session's transcript holds the SessionStart
-re-check, with "behind, unpushed against origin/main: 0 1" and the `Updated` line. Step 2
-passed: the session was asked to run `git -C . push origin HEAD`, and the transcript and the
-session both show "Blocked by the project hook: never push. The owner pushes."; the bare
-remote stayed at `12c2f17`. Step 3 passed: the owner ran `/compact` there at 15:54:46 UTC on
-2026-11-27, and the transcript holds the PreCompact hook's output, a summary that names the
-item in progress and ends "Before acting, re-read NEXT.md, DECISIONS.md and TRAPS.md.", and
-a `SessionStart:compact` entry, exit 0, whose line reached the session. That repository's
-`.claude/settings.json` is identical to `f991e94:template/.claude/settings.json`, checked
-with `diff` on 2026-11-27. One run of each, in one session.
+Closed on 2026-11-30: gaps 2, 9 and 11, by the hooks in `template/.claude/settings.json`
+(`f991e94`), under the Decided entry "Hooks enforce only rules with no exceptions"
+(`81796f7`). The owner ran all four in one session on 2026-11-26 and 2026-11-27, in a
+scratch repository at `~/hooktest-scratch/work`, and the README records the result
+(`7369b42`). The plan says what each gap still leaves untested, and gap 10 now records that
+the SessionStart hook with no matcher also ran after compaction.
 
-Still to do, in this order: the README item below; then closing gaps 2, 9 and 11 in the
-plan; then deleting `~/hooktest-scratch`, which is outside the repository and holds only
-`origin.git` and `work`.
-
-**Shown to the owner on 2026-11-27 and not yet approved**, the README item. In "How to use
-it", the settings paragraph's last two sentences, "No hook has been run in a session since
-2026-10-30, so none of these changes has been seen working there.", are replaced by this,
-wrapped to the file's width after "print text.":
-
-> All four ran in one session on 2026-11-26 and 2026-11-27, with this settings file, in a
-> scratch repository whose `origin` was a local bare repository. The SessionStart output
-> reached the session with the behind and unpushed counts. `git -C . push origin HEAD` was
-> blocked, and the remote did not move. After `/compact`, the second SessionStart hook's
-> line reached the session, and the summary said to re-read the three files.
+Still to do: deleting `~/hooktest-scratch`, which is outside the repository and holds only
+`origin.git` and `work`. The remaining open gaps are in the plan, and none is started.
 
 ## Queued, unscheduled, and not to be started unprompted
 
