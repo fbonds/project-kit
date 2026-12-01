@@ -22,10 +22,11 @@ the same bad idea on Thursday means arguing with the written reason. When you do
 mind, the new decision says what it replaced and why, and the old one stays in the git
 history.
 
-You can audit your agent without reading a line of code. Every check comes back in one shape:
-what the result was, what was deliberately broken to prove the check can fail, which path it
-used, what it actually looked at, and what it didn't check. Silence never means "verified."
-If it didn't look, it has to say so.
+You can audit a check by reading its report. Every check comes back in one shape: what the
+result was, what was deliberately broken to prove the check can fail, which path it used,
+what it actually looked at, and what it didn't check. Silence never means "verified." If it
+didn't look, it has to say so. The changes themselves come to you one diff at a time, each
+approved before the next starts, and the agent commits only when you ask.
 
 "Live" means live. Committed, pushed and released are three separate questions with three
 separate answers, each dated. The agent has to answer all three, so a fix still on your
