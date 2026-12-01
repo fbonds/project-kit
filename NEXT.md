@@ -56,6 +56,7 @@ the SessionStart hook with no matcher also ran after compaction.
 
 Still to do: deleting `~/hooktest-scratch`, which is outside the repository and holds only
 `origin.git` and `work`. The remaining open gaps are in the plan, and none is started.
+Gaps 18 to 21 were added on 2026-12-01, from github.com/mattpocock/skills read at `fe3b143`.
 
 ## Queued, unscheduled, and not to be started unprompted
 

@@ -102,3 +102,26 @@ their date.
     for Claude Code, unless the owner uses a second tool.
 17. Personal preferences may belong in `CLAUDE.local.md`, kept out of git (found 2026-11-23).
     The report marks this as its own inference. The owner decides.
+18. No bar for what enters `DECISIONS.md` (found 2026-12-01). Gaps 18 to 21 come from Matt
+    Pocock's skills repository, github.com/mattpocock/skills, read at `fe3b143` on
+    2026-12-01 and not added to the research record. The template says what an entry holds
+    and how it leaves, not what qualifies. That repository records a decision only when it
+    is hard to reverse, surprising without context, and the result of a real trade-off.
+    This repository's `DECISIONS.md` was cut on 2026-11-23 and 2026-11-25 to stay under
+    5,000 tokens.
+19. The interview asks one question at a time (found 2026-12-01). `HOWTOBUILD.md` says why:
+    each answer is about one thing, and the next question builds on it. That repository's
+    `grilling` skill asks, in each round, every question whose prerequisites are settled,
+    each with a recommended answer worded so that "yes" accepts it, and leaves a question
+    that depends on an unanswered one to a later round. Which suits the owner is untested.
+20. No reviewer checks the diff against the ten standards (found 2026-12-01).
+    `HOWTOBUILD.md` asks its reviewer for gaps that affect correctness against the spec,
+    and to skip style. That repository's `code-review` skill runs two reviewers in separate
+    fresh subagents, one against the spec and one against the repository's written
+    standards, and reports them side by side without merging, because a change can pass one
+    and fail the other.
+21. Three of the ten standards are headed as prohibitions (found 2026-12-01): rules 1, 2 and
+    8 in `template/CLAUDE.md`. That repository's `writing-for-agents` skill says a
+    prohibition makes the forbidden behaviour more available, and to state the behaviour
+    wanted instead, keeping a prohibition only for a hard guardrail and pairing it with the
+    positive. That is the skill author's claim, and untested here.
