@@ -10,11 +10,14 @@ judge before and after each step, rather than only at the end.
 ## 1. Interview
 
 Ask one question at a time until the spec below could be written without guessing. Ask
-about what it should do, not how to build it. Stop when every part of the spec has an answer
-or an `Open:` line.
+about what it should do, not how to build it. Give each question your recommended answer,
+worded so that "yes" accepts it. Look up whatever the repo or the tools can answer rather
+than asking it: the owner's part is the decisions. Stop when every part of the spec has an
+answer or an `Open:` line.
 
 One question at a time keeps each answer about one thing, and lets the next question build
-on the last answer.
+on the last answer. A recommended answer turns most questions into a yes, and shows the
+owner the reasoning to disagree with.
 
 ## 2. Write the spec
 

@@ -110,13 +110,13 @@ correct state file. Commit, then report what could not be verified. It also hold
 of what every file in the repo is for, which is what stops a document written on Tuesday
 from being invisible by Friday.
 
-**`HOWTOBUILD.md`** is the procedure for new work. The agent asks one question at a time
-until it can write a spec: what should be true, what must not change, what is out of scope,
-the checks, small tasks, and anything still open, marked as open. The owner approves the spec
-before any code. A fresh session builds it a task at a time, each from a check shown failing
-first, and a second session reviews work of more than one task against the spec. A small fix
-keeps only what must not change, a failing check first, and a run of the whole suite.
-`CLAUDE.md` names the command that runs the tests.
+**`HOWTOBUILD.md`** is the procedure for new work. The agent asks one question at a time,
+each with its recommended answer, until it can write a spec: what should be true, what must
+not change, what is out of scope, the checks, small tasks, and anything still open, marked as
+open. The owner approves the spec before any code. A fresh session builds it a task at a
+time, each from a check shown failing first, and a second session reviews work of more than
+one task against the spec. A small fix keeps only what must not change, a failing check
+first, and a run of the whole suite. `CLAUDE.md` names the command that runs the tests.
 
 **`NEXT.md`** is the working state, and the only file that answers "where were we". The
 template ships with its sections holding only instructions. The sections are In flight,
@@ -378,7 +378,10 @@ a time. Fetched on 2026-11-25.
 when it would be costly to undo, would puzzle a later reader, and came from a choice between
 real alternatives. The template's `DECISIONS.md` took the idea of a bar from it. Its own test
 is what a later session would get wrong without the entry, so that a cheap option the owner
-rejected still goes in. Fetched on 2026-12-01, and the link is pinned to the commit read.
+rejected still goes in. Its [grilling skill][pocock-grill] gives every question a
+recommended answer that "yes" accepts, and looks up facts rather than asking for them.
+`HOWTOBUILD.md` takes both, and keeps one question at a time where the skill asks several.
+Fetched on 2026-12-01, and the links are pinned to the commit read.
 
 [sp-verify]: https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md
 [sp-tdd]: https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md
@@ -391,6 +394,7 @@ rejected still goes in. Fetched on 2026-12-01, and the link is pinned to the com
 [bmad]: https://docs.bmad-method.org/start/how-bmad-works/
 [harper]: https://harper.blog/2025/02/16/my-llm-codegen-workflow-atm/
 [pocock-adr]: https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/engineering/domain-modeling/ADR-FORMAT.md
+[pocock-grill]: https://github.com/mattpocock/skills/blob/fe3b143d813e0d9f0b22531e4e4c5f239745d643/skills/productivity/grilling/SKILL.md
 
 ## License
 

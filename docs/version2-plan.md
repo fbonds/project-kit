@@ -118,11 +118,14 @@ their date.
     later session would otherwise pitch a rejected option again, undo something deliberate,
     or break a constraint the files do not show. The Decided entry says why Pocock's bar was
     not taken as written. Not done: checking this repository's own entries against the bar.
-19. The interview asks one question at a time (found 2026-12-01). `HOWTOBUILD.md` says why:
-    each answer is about one thing, and the next question builds on it. That repository's
-    `grilling` skill asks, in each round, every question whose prerequisites are settled,
-    each with a recommended answer worded so that "yes" accepts it, and leaves a question
-    that depends on an unanswered one to a later round. Which suits the owner is untested.
+19. The interview asks one question at a time (found 2026-12-01, closed 2026-12-01, owner's
+    decision). `HOWTOBUILD.md` says why: each answer is about one thing, and the next
+    question builds on it. That repository's `grilling` skill asks, in each round, every
+    question whose prerequisites are settled, each with a recommended answer worded so that
+    "yes" accepts it, and looks up facts rather than asking for them. The owner chose to
+    keep one question at a time and take the other two: each question now carries a
+    recommended answer, and the agent looks up what it can. Rounds of several questions
+    were not taken.
 20. No reviewer checks the diff against the ten standards (found 2026-12-01).
     `HOWTOBUILD.md` asks its reviewer for gaps that affect correctness against the spec,
     and to skip style. That repository's `code-review` skill runs two reviewers in separate
