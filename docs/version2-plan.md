@@ -90,10 +90,10 @@ their date.
     the memory files that loaded, and the owner can run it. The README's How to use it now
     gives that check, with how it failed on 2026-12-01: a session started one folder above
     its files listed only `~/.claude/CLAUDE.md`.
-13. No rule for when to start a fresh session (found 2026-11-23, partly closed 2026-11-25).
-    `HOWTOBUILD.md` starts a fresh session for each build. Still open: a rule for clearing
-    between unrelated tasks, or after corrections keep failing, as Anthropic's best
-    practices advise.
+13. No rule for when to start a fresh session (found 2026-11-23, partly closed 2026-11-25,
+    closed 2026-12-01). `HOWTOBUILD.md` starts a fresh session for each build. The README's
+    How to use it now starts one between unrelated tasks and after two corrections that did
+    not take, as Anthropic's best practices advise, with a save state first.
 14. No marker for an assumption written into a file (found 2026-11-23, partly closed
     2026-11-25, closed 2026-12-01). A spec under `HOWTOBUILD.md` marks what is unsettled
     with `Open:` lines. Step 2 of `HOWTOSAVESTATE.md` now asks for the same marker on

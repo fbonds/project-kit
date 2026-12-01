@@ -251,6 +251,10 @@ tells it to re-read `NEXT.md` after compaction, because Claude Code re-injects `
 then and not `NEXT.md`. That is an instruction the session may not follow, and whether it
 does has not been tested.
 
+Start a fresh session between unrelated tasks, and after two corrections on the same point
+have not taken, rather than trying a third. Save state first, so the new session starts from
+the files and not from a conversation full of the approach that failed.
+
 Delete any rule you will not enforce. A rule nobody enforces teaches the next reader that the
 rest are optional. Leave the gap in the numbering rather than closing it, so rule 7 still
 means rule 7 when someone names it across projects.
@@ -361,7 +365,9 @@ commit that deletes it names it.
 interview the owner until a spec can be written, save it to a file and build from it in a
 fresh session. It starts a bug fix from a failing test that reproduces the bug, and has a
 second agent review the diff against the spec, warning that a reviewer asked for problems
-always finds some. `HOWTOBUILD.md` takes that sequence. Fetched on 2026-11-25.
+always finds some. `HOWTOBUILD.md` takes that sequence. Fetched on 2026-11-25. Fetched again
+on 2026-12-01, it also clears the session between unrelated tasks and after two failed
+corrections, which How to use it takes, adding a save first.
 
 **GitHub Spec Kit, "Specification-Driven Development".** The [guide][speckit] has tests
 confirmed failing before any implementation, and marks what a spec leaves unsettled as
