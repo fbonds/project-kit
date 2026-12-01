@@ -39,9 +39,11 @@ their date.
    recognise the release examples. That part was written for a reader who does not build,
    and is dropped.
 4. The gap that approving a diff is a formality is dropped, because it was written for a
-   reader who does not read diffs. What stays is the tension it found: rule 10 asks for diff
-   approval, and the README says at line 24 "You can audit your agent without reading a line
-   of code."
+   reader who does not read diffs (closed 2026-12-01). What stayed was the tension it found:
+   rule 10 asks for diff approval, and the README said "You can audit your agent without
+   reading a line of code." That paragraph now says a check is audited by reading its
+   report, and that changes come one diff at a time, each approved before the next
+   (`2a9ac04`).
 5. There is no measured evidence. The README's Results are the owner's account of runs in
    private repositories. The harness in github.com/fbonds/project-kit-harness is queued and
    not built. The 2026-11-18 reading found no measured evidence for any of the nine sources
