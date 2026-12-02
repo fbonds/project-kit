@@ -34,7 +34,14 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 ## In flight
 
 **The first session sets up the kit**, on the branch `setup-prompt` from 2026-12-01, under
-the Decided entry of that name. Not merged, and no session has run the setup yet.
+the Decided entry of that name, to be merged into `main` once committed. The owner ran it in
+two scratch repositories, `~/setuptest-2026-12-01` and `~/setuptest2-2026-12-01`. In both the
+grep printed nothing after setup. The second ran the version with one question on the rules
+and the closing question, then the `HOWTOBUILD.md` interview, which produced a spec with
+three `Open:` lines before the owner stopped the test, on 2026-12-02. The chess game it
+specified was a test scenario only and will not be built. The Traps questions were added to
+setup after both runs and have not been run. The first scratch repository was deleted, and
+the second is deleted once its session is closed.
 
 Version 2 is finished and published. It was worked on the `version2` branch from 2026-11-21,
 under the Decided entry "project-kit is the owner's personal methodology", and every one of

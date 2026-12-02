@@ -219,10 +219,12 @@ from `git config user.name`, the test command from the build files and today's d
 each value to you one at a time with its recommended answer. That covers the placeholders
 `PROJECT`, `PROJECT_OWNER`, `PROJECT_TEST_COMMAND` and `YYYY-MM-DD`, and the fill-ins that
 carry none: the command that checks what this project publishes or deploys, at the top of
-`NEXT.md` and in `HOWTOSAVESTATE.md`. It asks once whether you will enforce every rule, and
-goes through them one at a time only if not. It shows the diff, and on approval deletes its
-own setup paragraph. Then it asks what you are building first, and starts the `HOWTOBUILD.md`
-interview if it is new work. Setup is done when this prints nothing:
+`NEXT.md` and in `HOWTOSAVESTATE.md`. It puts the questions in `TRAPS.md` to you together,
+recommending "not known yet" where the repo cannot tell. It asks once whether you will
+enforce every rule, and goes through them one at a time only if not. It shows the diff, and
+on approval deletes its own setup paragraph. Then it asks what you are building first, and
+starts the `HOWTOBUILD.md` interview if it is new work. Setup is done when this prints
+nothing:
 
 ```
 grep -n 'PROJECT\|YYYY-MM-DD' CLAUDE.md HOWTOSAVESTATE.md HOWTOBUILD.md \
@@ -232,10 +234,13 @@ grep -n 'PROJECT\|YYYY-MM-DD' CLAUDE.md HOWTOSAVESTATE.md HOWTOBUILD.md \
 Run the same grep once before that first session. If it prints nothing for `CLAUDE.md`,
 `NEXT.md`, `DECISIONS.md` or `TRAPS.md`, you copied this repository's own working files from
 its root instead of the ones in `template/`. Those root files are the kit applied to this
-repository, a small documentation project, and they are the only worked example here. On
-2026-12-01 one session ran an earlier version of this setup in a scratch repository, and the
-grep printed nothing after it. The version above, with the single question on the rules and
-the question about what comes first, has not been run.
+repository, a small documentation project, and they are the only worked example here. Two
+sessions ran this setup in scratch repositories on 2026-12-01 and 2026-12-02, and after each
+the grep printed nothing. The second asked once about the rules, asked what was being built
+first, and ran the `HOWTOBUILD.md` interview through to a spec under `docs/specs/` with its
+`Open:` lines, where the test stopped before approval. Neither asked the Traps questions,
+which the setup now asks, and that part has not been run. The build and the two reviews that
+follow a spec were not run.
 
 The optional settings file goes in `.claude/`:
 

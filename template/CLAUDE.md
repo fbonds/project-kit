@@ -8,12 +8,13 @@ files, and today's date. Then put each placeholder to the owner one at a time, w
 recommended answer worded so that "yes" accepts it. Ask the same way for the fill-ins that
 carry no placeholder: the command that checks what this project publishes or deploys, at the
 top of `NEXT.md` and in step 1 of `HOWTOSAVESTATE.md`, and the project's own files in that
-file's list. Ask once whether the owner will enforce every rule in this file, recommending
-yes. If not, go through the rules one at a time and delete the ones they will not enforce,
-because a rule nobody enforces teaches the next reader that the rest are optional too. Show
-the diff, and on approval delete this paragraph, which the grep also matches. Setup is done
-when the grep prints nothing. Then ask what the owner is building first, and if it is new
-work, start the interview in `HOWTOBUILD.md`.
+file's list. Put the questions in `TRAPS.md` to the owner together, each with a recommended
+answer, which is "not known yet" where the repo cannot tell. Ask once whether the owner will
+enforce every rule in this file, recommending yes. If not, go through the rules one at a time
+and delete the ones they will not enforce, because a rule nobody enforces teaches the next
+reader that the rest are optional too. Show the diff, and on approval delete this paragraph,
+which the grep also matches. Setup is done when the grep prints nothing. Then ask what the
+owner is building first, and if it is new work, start the interview in `HOWTOBUILD.md`.
 
 **Read `NEXT.md` first, and say that you have.** It is the working state: what shipped, what
 is in flight, what is queued. Then read `DECISIONS.md`, what was decided and ruled out, and
