@@ -21,7 +21,7 @@ template.** To use the kit in another repo, copy the files in `template/`.
 > The end-of-session procedure is `template/HOWTOSAVESTATE.md`. Stored memories load before
 > any file and go stale the same way: check them against the repo rather than trusting them.
 
-Updated 2026-12-01. Working state for project-kit. `README.md` is the public argument and
+Updated 2026-12-02. Working state for project-kit. `README.md` is the public argument and
 the only documentation, and the GitHub Pages site renders it. `template/` is the kit
 itself. `docs/` is the record of results, indexed in `docs/README.md`. There is no design
 document. The version 2 plan is `docs/version2-plan.md`, and this file holds what is queued.
@@ -33,23 +33,23 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-**The first session sets up the kit**, on the branch `setup-prompt` from 2026-12-01, under
-the Decided entry of that name, to be merged into `main` once committed. The owner ran it in
-two scratch repositories, `~/setuptest-2026-12-01` and `~/setuptest2-2026-12-01`. In both the
-grep printed nothing after setup. The second ran the version with one question on the rules
-and the closing question, then the `HOWTOBUILD.md` interview, which produced a spec with
-three `Open:` lines before the owner stopped the test, on 2026-12-02. The chess game it
-specified was a test scenario only and will not be built. The Traps questions were added to
-setup after both runs and have not been run. The first scratch repository was deleted, and
-the second is deleted once its session is closed.
+Nothing. The latest work, the first session setting up the kit, is merged and published. It
+was worked on the branch `setup-prompt` from 2026-12-01, under the Decided entry "The first
+session sets up the kit", and the owner fast-forwarded `main` to `bddb20f` and pushed it on
+2026-12-02. The owner ran the setup in two scratch repositories, `~/setuptest-2026-12-01` and
+`~/setuptest2-2026-12-01`, both since deleted. In both the grep printed nothing after setup.
+The second ran the version with one question on the rules and the closing question, then the
+`HOWTOBUILD.md` interview, which produced a spec with three `Open:` lines before the owner
+stopped the test. The chess game it specified was a test scenario only and will not be built.
+Not run: the Traps questions, added to setup after both runs, and everything in
+`HOWTOBUILD.md` after a spec.
 
-Version 2 is finished and published. It was worked on the `version2` branch from 2026-11-21,
-under the Decided entry "project-kit is the owner's personal methodology", and every one of
-the 22 gaps in `docs/version2-plan.md` is closed or marked not taken. What each source says
-is in `docs/research-2026-11-23-sources.md`. The owner merged it into `main` on 2026-12-01 as
-a fast-forward from `2f30d9f` to `e6044f6`, with no merge commit, and pushed it. The plan
-says what each gap still leaves untested, and `HOWTOBUILD.md` has not been used on real work.
-The owner now uses the kit on real work and tests it by hand, as Decided records.
+Version 2 was finished and published on 2026-12-01: the owner fast-forwarded `main` from
+`2f30d9f` to `e6044f6`. It was worked on the `version2` branch from 2026-11-21, under the
+Decided entry "project-kit is the owner's personal methodology", and every one of the 22 gaps
+in `docs/version2-plan.md` is closed or marked not taken. What each source says is in
+`docs/research-2026-11-23-sources.md`, and the plan says what each gap still leaves untested.
+The owner uses the kit on real work and tests it by hand, as Decided records.
 
 ## Queued, unscheduled, and not to be started unprompted
 
@@ -67,33 +67,37 @@ details exist or will be supplied, and the README's start date had become 16 Sep
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-12-01 18:15 UTC, re-checked against the remote at that time.
+As of 2026-12-02 22:57 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
 fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
-stale. Snapshot, not to be trusted: GitHub had `main` at `e6044f6` and `version2` at
-`04ee41e`. Unpushed on `main`: the commit carrying this sentence. Local `version2` was at
-`e6044f6`, one ahead of GitHub's, and is no longer worked on. The owner pushes, so this moves
-with no commit here to record it. A commit ID written into this file is the ID at
+stale. Snapshot, not to be trusted: GitHub had `main` at `bddb20f`, `setup-prompt` at
+`c900a69` and `version2` at `04ee41e`. Unpushed on `main`: the commit carrying this sentence.
+Local `setup-prompt` and `version2` are ahead of GitHub's copies, are merged into `main`, and
+are no longer worked on; whether to delete them is the owner's call. The owner pushes, so
+this moves with no commit here to record it. A commit ID written into this file is the ID at
 the time of writing, and a rebase replaces it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published. Last
-published: `e6044f6`, pushed to `main` at 18:10:30 UTC on 2026-12-01, read from the activity
-log, with the ID from `git ls-remote`. The last push to `version2` was `04ee41e` at 18:09:04
-UTC the same day. No tags, no GitHub releases, no issues and no pull requests, each read at
-the time above.
+published: `bddb20f`, pushed to `main` at 17:47:40 UTC on 2026-12-02, read from the activity
+log, with the ID from `git ls-remote`. No tags, no GitHub releases, no issues and no pull
+requests, each read at the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
-Its latest build was `built` on `e6044f6` at 18:11:11 UTC on 2026-12-01, read from the Pages
-API. The page, fetched with a cache buster at about 18:12 UTC, had the README's 10 headings
-in order, the title "project-kit | A solo methodology for Claude Code", and "six Markdown
-files". Its words matched the README's once curly apostrophes were normalised, apart from the
-numbers 1 to 10, which the page renders as list markers, and the theme's footer and heading
-anchors. `NEXT.md`, `DECISIONS.md` and `template/CLAUDE.md` returned 404. Not done this time:
-a planted change to show the comparison can fail, which was done on 2026-11-12, and viewing
-the page in a browser.
+The push of `bddb20f` started a Pages build at 17:47:41 UTC during a GitHub Actions outage,
+which GitHub's status page reported as a major outage of Actions. That build stayed
+`building` with no `pages-build-deployment` run for over five hours, including after the
+status page showed Actions operational at 20:02 UTC. On the owner's approval, `gh api -X POST
+repos/fbonds/project-kit/pages/builds` requested a new build at about 22:56 UTC, and it was
+`built` on `bddb20f` at 22:56:59 UTC, read from the Pages API and the run list. The page,
+fetched with a cache buster at about 22:57 UTC, had the README's 10 headings in order, the
+title "project-kit | A solo methodology for Claude Code", and the new setup text. Its words
+matched the README's once curly apostrophes were normalised, apart from the numbers 1 to 10,
+which the page renders as list markers, and the theme's footer and heading anchors. A planted
+one-word change to the README copy was reported as a difference. `NEXT.md` and `DECISIONS.md`
+returned 404. Not done: viewing the page in a browser.
 
 **Outside the repository.** The GitHub description and topics change with no commit here. On
 2026-12-01, just after the push to `main` at 18:10:30 UTC and with the owner's approval, the
@@ -123,7 +127,11 @@ folder under the home directory measured `TRAPS.md` at 4.9k tokens for 2,478 wor
 started from the home directory itself loaded none of the copies, and `! pwd` showed why.
 `DECISIONS.md` was then shortened to 2,239 words, not measured since. No trap qualifies to
 leave `TRAPS.md`, so the next trap will push it past 5,000. The second part of the rule in
-the Decided entry then lets a trap be cut to its "Recognise it" line.
+the Decided entry then lets a trap be cut to its "Recognise it" line. One trap from
+2026-12-02 is waiting for room and is written here instead: a Pages build can stay `building`
+after a GitHub Actions outage with no `pages-build-deployment` run, and does not recover by
+itself; requesting a build with `gh api -X POST repos/fbonds/project-kit/pages/builds` fixed
+it.
 
 **Raised by the review, not decided:** whether the memory rule should generalise to any
 external context, whether rule 10 belongs in a separate operating-policy section, and whether
