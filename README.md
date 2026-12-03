@@ -325,7 +325,7 @@ the skill being tested.
 
 ## Results
 
-Cold-session runs since 16 September 2026: dozens, on most days of most weeks, including 29
+Cold-session runs since mid-September 2026: dozens, on most days of most weeks, including 29
 and 30 October, across several private repositories for different projects, all in
 development at the same time. All passed when the session before had been told to save state
 and the new one was told to read `CLAUDE.md` and comply. Each picked up where the last

@@ -57,13 +57,16 @@ The owner uses the kit on real work and tests it by hand, as Decided records.
 2026-10-26 that it has been run at least once a week since 2026-09-17, in repositories using
 the kit, all passing, and on 2026-10-30 that it has been used dozens of times and "works
 flawlessly", with the condition that the session before it was told to save state before
-quitting. Later the same day the owner added that the runs happen on most days of most
-weeks, including 29 and 30 October, across several private repositories for different
-projects developed at the same time, and that each picked up where the last session left
-off. The README's Results records all of it as attested. No run was recorded with its
-repository or with whether `NEXT.md` was stale. On 2026-11-06 the owner said none of those
-details exist or will be supplied, and the README's start date had become 16 September in
-`e2a3eb4`. No run lines get written for them, as Decided records.
+quitting. Later the same day the owner added that the runs happen on most days of most weeks,
+including 29 and 30 October, across several private repositories for different projects
+developed at the same time, and that each picked up where the last session left off. The
+README's Results records all of it as attested. No run was recorded with its repository or
+with whether `NEXT.md` was stale. On 2026-11-06 the owner said none of those details exist or
+will be supplied. The README's start date became 16 September in `e2a3eb4`, which conflicted
+with `docs/result-2026-09-17-claim-review.md`, written 17 September, saying at line 19 that
+the test "has still not been run". On 2026-12-03 the owner, unsure of the exact day, chose
+"since mid-September 2026" for the README. No run lines get written for them, as Decided
+records.
 
 ## Committed, pushed, released: three separate questions
 
@@ -113,13 +116,6 @@ still lists the harness as queued in its own `NEXT.md`, and only the owner can c
 archive it.
 
 ## Open, not blocking
-
-**The README and the September result disagree on when runs began.** The README's Results
-says cold-session runs since 16 September 2026. `docs/result-2026-09-17-claim-review.md`,
-written 17 September, says at line 19 that the test "has still not been run", and its header
-says that was true then. Neither date was picked. The 2026-11-06 Decided entry planned to
-state this in a note in `docs/` once harness results existed. That entry left on 2026-12-01
-with the harness, and is at `git show 5cdb428:DECISIONS.md`.
 
 **`TRAPS.md` and `DECISIONS.md` are near their limit.** On 2026-12-01, `/context` in a new
 folder under the home directory measured `TRAPS.md` at 4.9k tokens for 2,478 words,
