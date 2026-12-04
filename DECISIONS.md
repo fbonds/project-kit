@@ -198,3 +198,9 @@ each value it can, put each one to the owner with a recommended answer, and dele
 paragraph on approval. It replaces filling in by hand from the grep's output, and the HTML
 comment that asked for it, which Claude Code strips. A setup script was not chosen, because
 the agent can look up the values and ask about the fill-ins the grep cannot see.
+
+**Rule 1 covers checks, not direct reads** (2026-12-04, owner's decision). A check reports a
+result on someone's behalf and must be shown failing. A direct read quotes the artifact at a
+resolved path and reports "none, a direct read". Leaving rule 1 unscoped was rejected,
+because every read reported "not shown failing", and so was requiring a contrasting search
+for each read, because many reads have nothing to contrast with.

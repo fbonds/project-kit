@@ -51,8 +51,11 @@ borrowed one. Do not delete an example and leave a bare rule behind.
 input, and the report says what was broken.** A check that cannot fail is not evidence, and
 it is indistinguishable from a passing one in the report. Three checks were once reported as
 verification when none of them could fail, and a guard test written to catch a drifted
-dependency tree was invalid because the build regenerated what had been stripped to break
-it.
+dependency tree was invalid because the build regenerated what had been stripped to break it.
+Rule 1 covers checks: anything that reports a result on your behalf, such as a test, a
+script, a `grep -c`, a diff that prints nothing, or a yes. A direct read is not a check. It
+opens the artifact itself at a resolved path and quotes its text, and the quote is the
+evidence, so there is nothing to break.
 
 **2. Never verify through a path that can resolve to your own development copy.** The
 failure is not that the check was wrong; it is that the check never looked at the thing
@@ -113,7 +116,8 @@ batching removes that moment.
 
 **Report a check in this shape.** Each line holds the evidence in words. A yes or a tick in
 place of it leaves the line unanswered. If the check was never shown failing, write that on
-its line, and the result does not count as verified.
+its line, and the result does not count as verified. For a direct read, write "none, a direct
+read" on the Shown failing line and put the quote on the Result line.
 
 ```
 Result: what the output showed, pasted or quoted.

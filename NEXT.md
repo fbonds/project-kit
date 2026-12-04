@@ -33,12 +33,15 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-**The README's start date for the cold-session runs**, from 2026-12-03, on the local branch
-`start-date`. `208f0ff` changes "since 16 September 2026" to "since mid-September 2026", the
-owner's choice, and `main` was fast-forwarded to it locally. Not pushed, so the site still
-says 16 September. After the push: confirm the Pages build and that the live page says
-mid-September. Of the long-standing open questions, the owner chose this one first.
-Recommended next and not yet agreed: whether rule 1 needs scoping.
+**Rule 1 covers checks, not direct reads**, on the branch `rule1-scope` from 2026-12-04,
+under the Decided entry of that name. Not merged. It closes the open question the owner
+raised on 2026-11-06. The README's pitch and the GitHub description were re-read against it
+and need no change.
+
+The start-date fix before it is published: `208f0ff` changed the README to "since
+mid-September 2026", the owner pushed `main` to `f981d17` on 2026-12-04, and Pages built
+`f981d17` at 16:31:21 UTC. A cache-busted fetch of the live page found "since mid-September
+2026" once and no "16 September".
 
 The work before it, the first session setting up the kit, is merged and published. It was
 worked on the branch `setup-prompt` from 2026-12-01, under the Decided entry "The first
@@ -147,10 +150,3 @@ instruction file's name, which the follow-up exchange says the owner proposed, w
 `973cf51`. The owner's own wording is not in this repository. The only version here is the
 reviewer's paraphrase in `docs/review-2026-09-17-followup.md`. None of the other three is
 queued.
-
-**Whether rule 1 needs scoping** (raised by the owner on 2026-11-06, undecided). Rule 1 does
-not say how it applies to a direct read of the artifact, such as opening a file to confirm a
-line, where there is nothing to break. Under the report shape in `template/CLAUDE.md`, every
-such read reports "not shown failing" and counts as unverified. Rule 1 and the shape stay as
-they are until this is decided. The README's pitch and the GitHub description both depend on
-rule 1 as written, so a change to its scope means re-reading both.

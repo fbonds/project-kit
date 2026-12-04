@@ -194,7 +194,9 @@ project produces one.
 Rule 1 is the step test-driven development requires of a unit test: watch it fail before
 trusting it. The rule extends that to anything else that reports a pass, such as a build
 guard, a release check or a script that checks a published doc. The build guard under "Where
-the rules came from" is the case for it.
+the rules came from" is the case for it. A direct read of the artifact, quoted, is not a
+check: it reports nothing on its own, so there is nothing to break, and the report quotes it
+instead.
 
 Numbering is stable, so a rule can be named by number across projects.
 
