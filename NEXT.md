@@ -21,7 +21,7 @@ template.** To use the kit in another repo, copy the files in `template/`.
 > The end-of-session procedure is `template/HOWTOSAVESTATE.md`. Stored memories load before
 > any file and go stale the same way: check them against the repo rather than trusting them.
 
-Updated 2026-12-02. Working state for project-kit. `README.md` is the public argument and
+Updated 2026-12-04. Working state for project-kit. `README.md` is the public argument and
 the only documentation, and the GitHub Pages site renders it. `template/` is the kit
 itself. `docs/` is the record of results, indexed in `docs/README.md`. There is no design
 document. The version 2 plan is `docs/version2-plan.md`, and this file holds what is queued.
@@ -33,8 +33,15 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-Nothing. The latest work, the first session setting up the kit, is merged and published. It
-was worked on the branch `setup-prompt` from 2026-12-01, under the Decided entry "The first
+**The README's start date for the cold-session runs**, from 2026-12-03, on the local branch
+`start-date`. `208f0ff` changes "since 16 September 2026" to "since mid-September 2026", the
+owner's choice, and `main` was fast-forwarded to it locally. Not pushed, so the site still
+says 16 September. After the push: confirm the Pages build and that the live page says
+mid-September. Of the long-standing open questions, the owner chose this one first.
+Recommended next and not yet agreed: whether rule 1 needs scoping.
+
+The work before it, the first session setting up the kit, is merged and published. It was
+worked on the branch `setup-prompt` from 2026-12-01, under the Decided entry "The first
 session sets up the kit", and the owner fast-forwarded `main` to `bddb20f` and pushed it on
 2026-12-02. The owner ran the setup in two scratch repositories, `~/setuptest-2026-12-01` and
 `~/setuptest2-2026-12-01`, both since deleted. In both the grep printed nothing after setup.
@@ -70,22 +77,24 @@ records.
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-12-02 22:57 UTC, re-checked against the remote at that time.
+As of 2026-12-04 00:40 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
 fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
-stale. Snapshot, not to be trusted: GitHub had `main` at `bddb20f`, `setup-prompt` at
-`c900a69` and `version2` at `04ee41e`. Unpushed on `main`: the commit carrying this sentence.
-Local `setup-prompt` and `version2` are ahead of GitHub's copies, are merged into `main`, and
-are no longer worked on; whether to delete them is the owner's call. The owner pushes, so
-this moves with no commit here to record it. A commit ID written into this file is the ID at
-the time of writing, and a rebase replaces it.
+stale. Snapshot, not to be trusted: GitHub had `main` at `f6b03db`, `setup-prompt` at
+`c900a69` and `version2` at `04ee41e`. Unpushed on `main`: `208f0ff` and the commit carrying
+this sentence. Local `start-date` is at `208f0ff` and was never pushed. Local `setup-prompt`
+and `version2` are ahead of GitHub's copies. All three are merged into `main` and no longer
+worked on, and whether to delete them is the owner's call. The owner pushes, so this moves
+with no commit here to record it. A commit ID written into this file is the ID at the time of
+writing, and a rebase replaces it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published. Last
-published: `bddb20f`, pushed to `main` at 17:47:40 UTC on 2026-12-02, read from the activity
-log, with the ID from `git ls-remote`. No tags, no GitHub releases, no issues and no pull
+published: `f6b03db`, pushed to `main` at 00:39:26 UTC on 2026-12-03, which changed only this
+file. The README the site renders is the one in `bddb20f`. Both read from the activity log,
+with the IDs from `git ls-remote`. No tags, no GitHub releases, no issues and no pull
 requests, each read at the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
@@ -100,7 +109,9 @@ title "project-kit | A solo methodology for Claude Code", and the new setup text
 matched the README's once curly apostrophes were normalised, apart from the numbers 1 to 10,
 which the page renders as list markers, and the theme's footer and heading anchors. A planted
 one-word change to the README copy was reported as a difference. `NEXT.md` and `DECISIONS.md`
-returned 404. Not done: viewing the page in a browser.
+returned 404. Not done: viewing the page in a browser. The latest build, read at the time
+above, was `built` on `f6b03db` at 00:40:01 UTC on 2026-12-03; the page was not fetched after
+it, because that commit changed no published file.
 
 **Outside the repository.** The GitHub description and topics change with no commit here. On
 2026-12-01, just after the push to `main` at 18:10:30 UTC and with the owner's approval, the
