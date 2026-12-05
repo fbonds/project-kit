@@ -21,7 +21,7 @@ template.** To use the kit in another repo, copy the files in `template/`.
 > The end-of-session procedure is `template/HOWTOSAVESTATE.md`. Stored memories load before
 > any file and go stale the same way: check them against the repo rather than trusting them.
 
-Updated 2026-12-04. Working state for project-kit. `README.md` is the public argument and
+Updated 2026-12-05. Working state for project-kit. `README.md` is the public argument and
 the only documentation, and the GitHub Pages site renders it. `template/` is the kit
 itself. `docs/` is the record of results, indexed in `docs/README.md`. There is no design
 document. The version 2 plan is `docs/version2-plan.md`, and this file holds what is queued.
@@ -33,10 +33,25 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-**Rule 1 covers checks, not direct reads**, on the branch `rule1-scope` from 2026-12-04,
-under the Decided entry of that name. Not merged. It closes the open question the owner
-raised on 2026-11-06. The README's pitch and the GitHub description were re-read against it
-and need no change.
+**Rule 1 covers checks, not direct reads**, on the local branch `rule1-scope` from
+2026-12-04, under the Decided entry of that name, committed as `69d2da0` and not merged or
+pushed. It closes the open question the owner raised on 2026-11-06. The README's pitch and
+the GitHub description were re-read against it and need no change, by this session's reading;
+the owner may read the description more strictly. Blocking the merge: on 2026-12-04
+`/context` measured `DECISIONS.md` at 5k tokens for 2,342 words, at the limit.
+
+**Shown to the owner on 2026-12-04 and not yet approved:** shortening four Decided entries to
+what is in force, each ending with a pointer to `git show 69d2da0:DECISIONS.md`, taking the
+file to 2,192 words. "The template takes the same shape as this repository" keeps the
+standards in full in `CLAUDE.md`, the 2,000-word limit for `NEXT.md`, the two slow files and
+the placeholder in each file, and drops its history, including "five Markdown files", now
+wrong. "Root working files use the names the kit tells users to use" keeps the four names,
+the visible notice, no placeholders and the two rejected alternatives. "Closed entries leave
+this file when it nears its limit" keeps the rule and drops the account of the entries that
+left on 2026-11-23. "The kit gets a building procedure" keeps the procedure in outline and
+the two rejected alternatives, and drops details `HOWTOBUILD.md` now holds, including the
+stale single review. After approval: commit on `rule1-scope`, fast-forward `main`, and the
+owner pushes.
 
 The start-date fix before it is published: `208f0ff` changed the README to "since
 mid-September 2026", the owner pushed `main` to `f981d17` on 2026-12-04, and Pages built
@@ -80,25 +95,24 @@ records.
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-12-04 00:40 UTC, re-checked against the remote at that time.
+As of 2026-12-05 00:33 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
 fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
-stale. Snapshot, not to be trusted: GitHub had `main` at `f6b03db`, `setup-prompt` at
-`c900a69` and `version2` at `04ee41e`. Unpushed on `main`: `208f0ff` and the commit carrying
-this sentence. Local `start-date` is at `208f0ff` and was never pushed. Local `setup-prompt`
-and `version2` are ahead of GitHub's copies. All three are merged into `main` and no longer
-worked on, and whether to delete them is the owner's call. The owner pushes, so this moves
-with no commit here to record it. A commit ID written into this file is the ID at the time of
-writing, and a rebase replaces it.
+stale. Snapshot, not to be trusted: GitHub had `main` at `f981d17`, `setup-prompt` at
+`c900a69` and `version2` at `04ee41e`. Local `main` matched GitHub. Local `rule1-scope` holds
+`69d2da0` and the commit carrying this sentence, never pushed. Local `start-date`,
+`setup-prompt` and `version2` are merged into `main` and no longer worked on, and whether to
+delete them is the owner's call. The owner pushes, so this moves with no commit here to
+record it. A commit ID written into this file is the ID at the time of writing, and a rebase
+replaces it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published. Last
-published: `f6b03db`, pushed to `main` at 00:39:26 UTC on 2026-12-03, which changed only this
-file. The README the site renders is the one in `bddb20f`. Both read from the activity log,
-with the IDs from `git ls-remote`. No tags, no GitHub releases, no issues and no pull
-requests, each read at the time above.
+published: `f981d17`, pushed to `main` at 16:30:42 UTC on 2026-12-04, carrying the start-date
+fix. Read from the activity log, with the ID from `git ls-remote`. No tags, no GitHub
+releases, no issues and no pull requests, each read at the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
 The push of `bddb20f` started a Pages build at 17:47:41 UTC during a GitHub Actions outage,
@@ -113,8 +127,8 @@ matched the README's once curly apostrophes were normalised, apart from the numb
 which the page renders as list markers, and the theme's footer and heading anchors. A planted
 one-word change to the README copy was reported as a difference. `NEXT.md` and `DECISIONS.md`
 returned 404. Not done: viewing the page in a browser. The latest build, read at the time
-above, was `built` on `f6b03db` at 00:40:01 UTC on 2026-12-03; the page was not fetched after
-it, because that commit changed no published file.
+above, was `built` on `f981d17` at 16:31:21 UTC on 2026-12-04, and a cache-busted fetch then
+found "since mid-September 2026" once and no "16 September".
 
 **Outside the repository.** The GitHub description and topics change with no commit here. On
 2026-12-01, just after the push to `main` at 18:10:30 UTC and with the owner's approval, the
@@ -131,17 +145,17 @@ archive it.
 
 ## Open, not blocking
 
-**`TRAPS.md` and `DECISIONS.md` are near their limit.** On 2026-12-01, `/context` in a new
-folder under the home directory measured `TRAPS.md` at 4.9k tokens for 2,478 words,
-`DECISIONS.md` at 4.8k for 2,279 words, and this file at 3.5k for 1,563 words. A session
-started from the home directory itself loaded none of the copies, and `! pwd` showed why.
-`DECISIONS.md` was then shortened to 2,239 words, not measured since. No trap qualifies to
-leave `TRAPS.md`, so the next trap will push it past 5,000. The second part of the rule in
-the Decided entry then lets a trap be cut to its "Recognise it" line. One trap from
-2026-12-02 is waiting for room and is written here instead: a Pages build can stay `building`
-after a GitHub Actions outage with no `pages-build-deployment` run, and does not recover by
-itself; requesting a build with `gh api -X POST repos/fbonds/project-kit/pages/builds` fixed
-it.
+**`TRAPS.md` and `DECISIONS.md` are at their limit.** On 2026-12-04, `/context` in
+`~/measure-2026-12-04`, a folder under the home directory holding copies of the three files,
+measured `DECISIONS.md` at 5k tokens for 2,342 words, `TRAPS.md` at 4.9k for 2,478 words, and
+this file at 3.7k for 1,667 words, the versions in `69d2da0`. That folder still exists,
+because the owner had not confirmed its session closed; delete it once it is. No trap
+qualifies to leave `TRAPS.md`, so the next trap will push it past 5,000, and the second part
+of the rule in the Decided entry then lets a trap be cut to its "Recognise it" line. One trap
+from 2026-12-02 is waiting for room and is written here instead: a Pages build can stay
+`building` after a GitHub Actions outage with no `pages-build-deployment` run, and does not
+recover by itself; requesting a build with `gh api -X POST
+repos/fbonds/project-kit/pages/builds` fixed it.
 
 **Raised by the review, not decided:** whether the memory rule should generalise to any
 external context, whether rule 10 belongs in a separate operating-policy section, and whether
