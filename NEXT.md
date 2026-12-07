@@ -37,21 +37,11 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 2026-12-04, under the Decided entry of that name, committed as `69d2da0` and not merged or
 pushed. It closes the open question the owner raised on 2026-11-06. The README's pitch and
 the GitHub description were re-read against it and need no change, by this session's reading;
-the owner may read the description more strictly. Blocking the merge: on 2026-12-04
-`/context` measured `DECISIONS.md` at 5k tokens for 2,342 words, at the limit.
-
-**Shown to the owner on 2026-12-04 and not yet approved:** shortening four Decided entries to
-what is in force, each ending with a pointer to `git show 69d2da0:DECISIONS.md`, taking the
-file to 2,192 words. "The template takes the same shape as this repository" keeps the
-standards in full in `CLAUDE.md`, the 2,000-word limit for `NEXT.md`, the two slow files and
-the placeholder in each file, and drops its history, including "five Markdown files", now
-wrong. "Root working files use the names the kit tells users to use" keeps the four names,
-the visible notice, no placeholders and the two rejected alternatives. "Closed entries leave
-this file when it nears its limit" keeps the rule and drops the account of the entries that
-left on 2026-11-23. "The kit gets a building procedure" keeps the procedure in outline and
-the two rejected alternatives, and drops details `HOWTOBUILD.md` now holds, including the
-stale single review. After approval: commit on `rule1-scope`, fast-forward `main`, and the
-owner pushes.
+the owner may read the description more strictly. On 2026-12-04 `/context` measured
+`DECISIONS.md` at 5k tokens for 2,342 words, at the limit, so on 2026-12-07, with the owner's
+approval, four Decided entries were shortened to what is in force, each pointing at `git show
+69d2da0:DECISIONS.md` for the longer text, taking the file to 2,192 words, not measured
+since. Next: fast-forward `main` to `rule1-scope`, and the owner pushes.
 
 The start-date fix before it is published: `208f0ff` changed the README to "since
 mid-September 2026", the owner pushed `main` to `f981d17` on 2026-12-04, and Pages built
@@ -148,14 +138,14 @@ archive it.
 **`TRAPS.md` and `DECISIONS.md` are at their limit.** On 2026-12-04, `/context` in
 `~/measure-2026-12-04`, a folder under the home directory holding copies of the three files,
 measured `DECISIONS.md` at 5k tokens for 2,342 words, `TRAPS.md` at 4.9k for 2,478 words, and
-this file at 3.7k for 1,667 words, the versions in `69d2da0`. That folder still exists,
-because the owner had not confirmed its session closed; delete it once it is. No trap
-qualifies to leave `TRAPS.md`, so the next trap will push it past 5,000, and the second part
-of the rule in the Decided entry then lets a trap be cut to its "Recognise it" line. One trap
-from 2026-12-02 is waiting for room and is written here instead: a Pages build can stay
-`building` after a GitHub Actions outage with no `pages-build-deployment` run, and does not
-recover by itself; requesting a build with `gh api -X POST
-repos/fbonds/project-kit/pages/builds` fixed it.
+this file at 3.7k for 1,667 words, the versions in `69d2da0`. `DECISIONS.md` was shortened to
+2,192 words on 2026-12-07. The folder was deleted on 2026-12-07, after its copies were
+confirmed unchanged. No trap qualifies to leave `TRAPS.md`, so the next trap will push it
+past 5,000, and the second part of the rule in the Decided entry then lets a trap be cut to
+its "Recognise it" line. One trap from 2026-12-02 is waiting for room and is written here
+instead: a Pages build can stay `building` after a GitHub Actions outage with no
+`pages-build-deployment` run, and does not recover by itself; requesting a build with `gh api
+-X POST repos/fbonds/project-kit/pages/builds` fixed it.
 
 **Raised by the review, not decided:** whether the memory rule should generalise to any
 external context, whether rule 10 belongs in a separate operating-policy section, and whether

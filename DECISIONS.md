@@ -97,32 +97,24 @@ any of it and to forget the article. Shortened on 2026-12-01 to make room here. 
 entry is in `git show d305b6a:DECISIONS.md`.
 
 **The template takes the same shape as this repository** (2026-11-23, owner's decision).
-It has five Markdown files. `CLAUDE.md` carries the ten standards in full, replacing its
-five-bullet summary, because Claude Code re-injects it after compaction. `NEXT.md` holds
-current state only, kept under 2,000 words by `wc -w`. `DECISIONS.md` and `TRAPS.md` hold
-the decisions and the traps, and `HOWTOSAVESTATE.md` saves to all three state files and
-checks their sizes. The word limit stands in for the 5,000-token limit, at the 2.0 to 2.2
-tokens per word measured here, which is an inference for any other project. The settings
-hook takes the fix for gap 8. Each new template file carries a placeholder, so the setup
-grep still catches a root file copied by mistake.
+`CLAUDE.md` carries the ten standards in full, because Claude Code re-injects it after
+compaction. `NEXT.md` holds current state under 2,000 words by `wc -w`, and `DECISIONS.md`
+and `TRAPS.md` hold what changes slowly. Each template file carries a placeholder, so the
+setup grep still catches a root file copied by mistake. Shortened on 2026-12-04 to make room
+here. The longer entry is in `git show 69d2da0:DECISIONS.md`.
 
 **Root working files use the names the kit tells users to use** (2026-11-23, owner's
-decision). They are `CLAUDE.md`, `NEXT.md`, `DECISIONS.md` and `TRAPS.md`, so this
-repository uses the kit the way a copier would. Each opens with a visible notice that it is
-not the template, in plain text, because Claude Code strips HTML comments and GitHub hides
-them. None contains the template's placeholder strings, so the setup grep prints no lines
-for them if they are copied by mistake. `HOWTOSAVESTATE.md` has no root copy. Renaming the
-files, and moving `CLAUDE.md` to `.claude/CLAUDE.md`, were rejected: both mean the
-repository does not use its own kit as written. This replaces the entry that named two
-files.
+decision): `CLAUDE.md`, `NEXT.md`, `DECISIONS.md` and `TRAPS.md`. Each opens with a visible
+notice that it is not the template, because Claude Code strips HTML comments, and none holds
+a placeholder string. Renaming them, or moving `CLAUDE.md` to `.claude/CLAUDE.md`, was
+rejected: the repository would not use its own kit as written. Shortened on 2026-12-04 to
+make room here. The longer entry is in `git show 69d2da0:DECISIONS.md`.
 
 **Closed entries leave this file when it nears its limit, from 2026-11-23** (owner's
-decision). An entry about a closed matter, whose substance a file in `docs/` already
-records, may be deleted when this file nears 5,000 tokens. The commit that deletes it names
-the file that covers it. Seven entries about the September 2026 review left on 2026-11-23.
-`docs/result-2026-09-17-claim-review.md` covers six, and the rule that a preserved review
-stays verbatim is in `CLAUDE.md`. The file as it stood before is
-`git show 541663b:DECISIONS.md`.
+decision). An entry about a closed matter, whose substance a file in `docs/` already records,
+may be deleted when this file nears 5,000 tokens, and the commit names the file that covers
+it. Shortened on 2026-12-04 to make room here. The longer entry is in
+`git show 69d2da0:DECISIONS.md`.
 
 **Credit lives in the README only** (2026-11-24, owner's decision). The template files are
 copied under MIT-0 with no notice required, and nothing in them is quoted from any source.
@@ -133,14 +125,11 @@ first rejecting it. This replaces the 2026-11-06 entry of the same name, which c
 for a split looked at and not taken.
 
 **The kit gets a building procedure, `HOWTOBUILD.md`** (2026-11-24, owner's decision). It
-takes an idea through an interview, one question at a time, to a dated spec under
-`docs/specs/`, approved before code, then small tasks built in a fresh session, each
-starting from a check shown failing. A spec says what must not change and marks open
-questions `Open:`. A small fix skips the interview and tasks but still starts from a failing
-check. A second session reviews multi-task work against the spec. Tests come first where
-one can run. `CLAUDE.md` names the test command, behind a placeholder the setup grep finds.
-Putting the procedure in `CLAUDE.md`, and one `SPEC.md` for all work, were rejected: the
-first would pass 200 lines, and the second grows without end.
+takes an idea through an interview to a dated spec under `docs/specs/`, approved before code,
+then small tasks built in a fresh session, each from a check shown failing. Putting the
+procedure in `CLAUDE.md`, and one `SPEC.md` for all work, were rejected: the first would pass
+200 lines, and the second grows without end. Shortened on 2026-12-04 to make room here. The
+longer entry is in `git show 69d2da0:DECISIONS.md`.
 
 **project-kit is the owner's personal methodology** (2026-11-21, owner's decision). The kit
 is the method the owner uses, offered to people who work the same way. Version 2 is worked on
