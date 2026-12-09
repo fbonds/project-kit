@@ -21,7 +21,7 @@ template.** To use the kit in another repo, copy the files in `template/`.
 > The end-of-session procedure is `template/HOWTOSAVESTATE.md`. Stored memories load before
 > any file and go stale the same way: check them against the repo rather than trusting them.
 
-Updated 2026-12-05. Working state for project-kit. `README.md` is the public argument and
+Updated 2026-12-08. Working state for project-kit. `README.md` is the public argument and
 the only documentation, and the GitHub Pages site renders it. `template/` is the kit
 itself. `docs/` is the record of results, indexed in `docs/README.md`. There is no design
 document. The version 2 plan is `docs/version2-plan.md`, and this file holds what is queued.
@@ -33,38 +33,39 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-**Rule 1 covers checks, not direct reads**, on the local branch `rule1-scope` from
-2026-12-04, under the Decided entry of that name, committed as `69d2da0` and not merged or
-pushed. It closes the open question the owner raised on 2026-11-06. The README's pitch and
-the GitHub description were re-read against it and need no change, by this session's reading;
-the owner may read the description more strictly. On 2026-12-04 `/context` measured
-`DECISIONS.md` at 5k tokens for 2,342 words, at the limit, so on 2026-12-07, with the owner's
-approval, four Decided entries were shortened to what is in force, each pointing at `git show
-69d2da0:DECISIONS.md` for the longer text, taking the file to 2,192 words, not measured
-since. Next: fast-forward `main` to `rule1-scope`, and the owner pushes.
+Nothing. The latest work is published: rule 1 covers checks, not direct reads, under the
+Decided entry of that name, closing the open question the owner raised on 2026-11-06. It was
+worked on the branch `rule1-scope` from 2026-12-04. `DECISIONS.md` measured 5k tokens on
+2026-12-04, so on 2026-12-07, with the owner's approval, four Decided entries were shortened
+to what is in force, each pointing at `git show 69d2da0:DECISIONS.md` for the longer text,
+taking the file to 2,192 words, not measured since. `main` was fast-forwarded to `7c43c1f`,
+and the owner pushed it on 2026-12-08. The README's pitch and the GitHub description were
+re-read against the change and need no change, by this session's reading; the owner may read
+the description more strictly.
 
-The start-date fix before it is published: `208f0ff` changed the README to "since
+The start-date fix before it was published: `208f0ff` changed the README to "since
 mid-September 2026", the owner pushed `main` to `f981d17` on 2026-12-04, and Pages built
 `f981d17` at 16:31:21 UTC. A cache-busted fetch of the live page found "since mid-September
 2026" once and no "16 September".
 
 The work before it, the first session setting up the kit, is merged and published. It was
 worked on the branch `setup-prompt` from 2026-12-01, under the Decided entry "The first
-session sets up the kit", and the owner fast-forwarded `main` to `bddb20f` and pushed it on
-2026-12-02. The owner ran the setup in two scratch repositories, `~/setuptest-2026-12-01` and
-`~/setuptest2-2026-12-01`, both since deleted. In both the grep printed nothing after setup.
-The second ran the version with one question on the rules and the closing question, then the
-`HOWTOBUILD.md` interview, which produced a spec with three `Open:` lines before the owner
-stopped the test. The chess game it specified was a test scenario only and will not be built.
-Not run: the Traps questions, added to setup after both runs, and everything in
+session sets up the kit", and `main` was fast-forwarded to `bddb20f`, which the owner pushed
+on 2026-12-02. The owner ran the setup in two scratch repositories, `~/setuptest-2026-12-01`
+and `~/setuptest2-2026-12-01`, both since deleted. In both the grep printed nothing after
+setup. The second ran the version with one question on the rules and the closing question,
+then the `HOWTOBUILD.md` interview, which produced a spec with three `Open:` lines before the
+owner stopped the test. The chess game it specified was a test scenario only and will not be
+built. Not run: the Traps questions, added to setup after both runs, and everything in
 `HOWTOBUILD.md` after a spec.
 
-Version 2 was finished and published on 2026-12-01: the owner fast-forwarded `main` from
-`2f30d9f` to `e6044f6`. It was worked on the `version2` branch from 2026-11-21, under the
-Decided entry "project-kit is the owner's personal methodology", and every one of the 22 gaps
-in `docs/version2-plan.md` is closed or marked not taken. What each source says is in
-`docs/research-2026-11-23-sources.md`, and the plan says what each gap still leaves untested.
-The owner uses the kit on real work and tests it by hand, as Decided records.
+Version 2 was finished and published on 2026-12-01: `main` was fast-forwarded from `2f30d9f`
+to `e6044f6`, and the owner pushed it. It was worked on the `version2` branch from
+2026-11-21, under the Decided entry "project-kit is the owner's personal methodology", and
+every one of the 22 gaps in `docs/version2-plan.md` is closed or marked not taken. What each
+source says is in `docs/research-2026-11-23-sources.md`, and the plan says what each gap
+still leaves untested. The owner uses the kit on real work and tests it by hand, as Decided
+records.
 
 ## Queued, unscheduled, and not to be started unprompted
 
@@ -85,23 +86,22 @@ records.
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-12-05 00:33 UTC, re-checked against the remote at that time.
+As of 2026-12-09 00:26 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
 fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
-stale. Snapshot, not to be trusted: GitHub had `main` at `f981d17`, `setup-prompt` at
-`c900a69` and `version2` at `04ee41e`. Local `main` matched GitHub. Local `rule1-scope` holds
-`69d2da0` and the commit carrying this sentence, never pushed. Local `start-date`,
-`setup-prompt` and `version2` are merged into `main` and no longer worked on, and whether to
-delete them is the owner's call. The owner pushes, so this moves with no commit here to
-record it. A commit ID written into this file is the ID at the time of writing, and a rebase
-replaces it.
+stale. Snapshot, not to be trusted: GitHub had `main` at `7c43c1f`, `setup-prompt` at
+`c900a69` and `version2` at `04ee41e`. Unpushed on `main`: the commit carrying this sentence.
+Local `rule1-scope` and `start-date` were never pushed. They and local `setup-prompt` and
+`version2` are merged into `main` and no longer worked on, and whether to delete them is the
+owner's call. The owner pushes, so this moves with no commit here to record it. A commit ID
+written into this file is the ID at the time of writing, and a rebase replaces it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published. Last
-published: `f981d17`, pushed to `main` at 16:30:42 UTC on 2026-12-04, carrying the start-date
-fix. Read from the activity log, with the ID from `git ls-remote`. No tags, no GitHub
+published: `7c43c1f`, pushed to `main` at 23:39:18 UTC on 2026-12-08, carrying rule 1's
+scoping. Read from the activity log, with the ID from `git ls-remote`. No tags, no GitHub
 releases, no issues and no pull requests, each read at the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
@@ -116,9 +116,9 @@ title "project-kit | A solo methodology for Claude Code", and the new setup text
 matched the README's once curly apostrophes were normalised, apart from the numbers 1 to 10,
 which the page renders as list markers, and the theme's footer and heading anchors. A planted
 one-word change to the README copy was reported as a difference. `NEXT.md` and `DECISIONS.md`
-returned 404. Not done: viewing the page in a browser. The latest build, read at the time
-above, was `built` on `f981d17` at 16:31:21 UTC on 2026-12-04, and a cache-busted fetch then
-found "since mid-September 2026" once and no "16 September".
+returned 404. Not done: viewing the page in a browser. The latest build was `built` on
+`7c43c1f` at 23:39:53 UTC on 2026-12-08, read from the Pages API, and a cache-busted fetch
+then found the new sentence "A direct read of the artifact, quoted, is not a check".
 
 **Outside the repository.** The GitHub description and topics change with no commit here. On
 2026-12-01, just after the push to `main` at 18:10:30 UTC and with the owner's approval, the
