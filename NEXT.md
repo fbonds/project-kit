@@ -21,7 +21,7 @@ template.** To use the kit in another repo, copy the files in `template/`.
 > The end-of-session procedure is `template/HOWTOSAVESTATE.md`. Stored memories load before
 > any file and go stale the same way: check them against the repo rather than trusting them.
 
-Updated 2026-12-08. Working state for project-kit. `README.md` is the public argument and
+Updated 2026-12-09. Working state for project-kit. `README.md` is the public argument and
 the only documentation, and the GitHub Pages site renders it. `template/` is the kit
 itself. `docs/` is the record of results, indexed in `docs/README.md`. There is no design
 document. The version 2 plan is `docs/version2-plan.md`, and this file holds what is queued.
@@ -33,15 +33,20 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-Nothing. The latest work is published: rule 1 covers checks, not direct reads, under the
-Decided entry of that name, closing the open question the owner raised on 2026-11-06. It was
-worked on the branch `rule1-scope` from 2026-12-04. `DECISIONS.md` measured 5k tokens on
-2026-12-04, so on 2026-12-07, with the owner's approval, four Decided entries were shortened
-to what is in force, each pointing at `git show 69d2da0:DECISIONS.md` for the longer text,
-taking the file to 2,192 words, not measured since. `main` was fast-forwarded to `7c43c1f`,
-and the owner pushed it on 2026-12-08. The README's pitch and the GitHub description were
-re-read against the change and need no change, by this session's reading; the owner may read
-the description more strictly.
+Nothing. On 2026-12-09 the September review's three structural suggestions were closed as not
+taken (`d4fe50b`), as Decided records, which leaves no long-standing open question. The owner
+deleted every branch but `main`, locally and on GitHub. What remains untested is tested by
+the owner using the kit on real work: the Traps questions in setup, and everything in
+`HOWTOBUILD.md` after a spec.
+
+Before that, rule 1 covers checks, not direct reads, under the Decided entry of that name,
+closing the open question the owner raised on 2026-11-06. It was worked on the branch
+`rule1-scope` from 2026-12-04. `DECISIONS.md` measured 5k tokens on 2026-12-04, so on
+2026-12-07, with the owner's approval, four Decided entries were shortened to what is in
+force, each pointing at `git show 69d2da0:DECISIONS.md` for the longer text, taking the file
+to 2,192 words. `main` was fast-forwarded to `7c43c1f`, and the owner pushed it on
+2026-12-08. The README's pitch and the GitHub description were re-read against the change and
+need no change, by this session's reading; the owner may read the description more strictly.
 
 The start-date fix before it was published: `208f0ff` changed the README to "since
 mid-September 2026", the owner pushed `main` to `f981d17` on 2026-12-04, and Pages built
@@ -86,23 +91,24 @@ records.
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-12-09 00:26 UTC, re-checked against the remote at that time.
+As of 2026-12-09 19:16 UTC, re-checked against the remote at that time.
 
 **Uncommitted.** Nothing apart from this save's edits, which are in the commit carrying them.
 
 **Unpushed.** Answer it with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
-fetch, on each branch, or `git ls-remote --heads origin` when the remote-tracking ref may be
-stale. Snapshot, not to be trusted: GitHub had `main` at `7c43c1f`, `setup-prompt` at
-`c900a69` and `version2` at `04ee41e`. Unpushed on `main`: the commit carrying this sentence.
-Local `rule1-scope` and `start-date` were never pushed. They and local `setup-prompt` and
-`version2` are merged into `main` and no longer worked on, and whether to delete them is the
-owner's call. The owner pushes, so this moves with no commit here to record it. A commit ID
-written into this file is the ID at the time of writing, and a rebase replaces it.
+fetch, or `git ls-remote --heads origin` when the remote-tracking ref may be stale. Snapshot,
+not to be trusted: GitHub had only `main`, at `d4fe50b`, and local `main` was the only
+branch. Unpushed on `main`: the commit carrying this sentence. `setup-prompt` and `version2`
+were deleted from GitHub at 19:16:15 UTC on 2026-12-09, read from the activity log, and every
+other branch was deleted locally the same day, all after confirming each was in `main`. The
+owner pushes, so this moves with no commit here to record it. A commit ID written into this
+file is the ID at the time of writing, and a rebase replaces it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published. Last
-published: `7c43c1f`, pushed to `main` at 23:39:18 UTC on 2026-12-08, carrying rule 1's
-scoping. Read from the activity log, with the ID from `git ls-remote`. No tags, no GitHub
-releases, no issues and no pull requests, each read at the time above.
+published: `d4fe50b`, pushed to `main` at 17:24:34 UTC on 2026-12-09, which changed only
+`DECISIONS.md` and this file. The README the site renders is the one in `7c43c1f`. Read from
+the activity log, with the IDs from `git ls-remote`. No tags, no GitHub releases, no issues
+and no pull requests, each read at the time above.
 
 The GitHub Pages site at https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`.
 The push of `bddb20f` started a Pages build at 17:47:41 UTC during a GitHub Actions outage,
@@ -118,7 +124,9 @@ which the page renders as list markers, and the theme's footer and heading ancho
 one-word change to the README copy was reported as a difference. `NEXT.md` and `DECISIONS.md`
 returned 404. Not done: viewing the page in a browser. The latest build was `built` on
 `7c43c1f` at 23:39:53 UTC on 2026-12-08, read from the Pages API, and a cache-busted fetch
-then found the new sentence "A direct read of the artifact, quoted, is not a check".
+then found the new sentence "A direct read of the artifact, quoted, is not a check". The
+latest build, read at the time above, was `built` on `d4fe50b` at 17:25:08 UTC on 2026-12-09;
+the page was not fetched after it, because that commit changed no published file.
 
 **Outside the repository.** The GitHub description and topics change with no commit here. On
 2026-12-01, just after the push to `main` at 18:10:30 UTC and with the owner's approval, the
@@ -139,7 +147,8 @@ archive it.
 `~/measure-2026-12-04`, a folder under the home directory holding copies of the three files,
 measured `DECISIONS.md` at 5k tokens for 2,342 words, `TRAPS.md` at 4.9k for 2,478 words, and
 this file at 3.7k for 1,667 words, the versions in `69d2da0`. `DECISIONS.md` was shortened to
-2,192 words on 2026-12-07. The folder was deleted on 2026-12-07, after its copies were
+2,192 words on 2026-12-07 and is 2,309 words after the entry of 2026-12-09, about 4.85k
+tokens by estimate, not measured. The folder was deleted on 2026-12-07, after its copies were
 confirmed unchanged. No trap qualifies to leave `TRAPS.md`, so the next trap will push it
 past 5,000, and the second part of the rule in the Decided entry then lets a trap be cut to
 its "Recognise it" line. One trap from 2026-12-02 is waiting for room and is written here
