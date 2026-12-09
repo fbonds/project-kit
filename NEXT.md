@@ -74,6 +74,12 @@ records.
 
 ## Queued, unscheduled, and not to be started unprompted
 
+**Record the first real `HOWTOBUILD.md` run** (2026-12-09, owner's acceptance). Version 2 is
+complete as designed. When the owner first takes a real feature through `HOWTOBUILD.md` to
+done, add one line to the README's Results saying what ran: the fresh build session, the
+failing check first on each task, and the two reviews, with what each found. Until then the
+build half is untested.
+
 **Recording cold-session runs.** The README defines the test. The owner reported on
 2026-10-26 that it has been run at least once a week since 2026-09-17, in repositories using
 the kit, all passing, and on 2026-10-30 that it has been used dozens of times and "works
