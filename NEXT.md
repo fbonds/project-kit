@@ -147,10 +147,8 @@ instead: a Pages build can stay `building` after a GitHub Actions outage with no
 `pages-build-deployment` run, and does not recover by itself; requesting a build with `gh api
 -X POST repos/fbonds/project-kit/pages/builds` fixed it.
 
-**Raised by the review, not decided:** whether the memory rule should generalise to any
-external context, whether rule 10 belongs in a separate operating-policy section, and whether
-the ten should split into always-on rules and procedures. The vendor-neutral note on the
-instruction file's name, which the follow-up exchange says the owner proposed, was done in
-`973cf51`. The owner's own wording is not in this repository. The only version here is the
-reviewer's paraphrase in `docs/review-2026-09-17-followup.md`. None of the other three is
-queued.
+**Raised by the review, closed on 2026-12-09.** The three structural suggestions in
+`docs/review-2026-09-17-original.md` are not taken, as Decided records. The vendor-neutral
+note on the instruction file's name, which the follow-up exchange says the owner proposed,
+was done in `973cf51`. The owner's own wording is not in this repository; the only version
+here is the reviewer's paraphrase in `docs/review-2026-09-17-followup.md`.

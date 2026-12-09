@@ -193,3 +193,12 @@ result on someone's behalf and must be shown failing. A direct read quotes the a
 resolved path and reports "none, a direct read". Leaving rule 1 unscoped was rejected,
 because every read reported "not shown failing", and so was requiring a contrasting search
 for each read, because many reads have nothing to contrast with.
+
+**The September review's three structural suggestions are not taken** (2026-12-09, owner's
+decision). Generalising rule 9 to all external context is covered by rule 3, which treats a
+ticket, a summary or old documentation as a description to check against the artifact, and by
+rule 8, and rule 9 stays specific because memories load before any file. Moving rule 10 out
+of the standards would break the stable numbering, and the rule already calls itself a
+working agreement, with the Working rules carrying the operating policy. Splitting the ten
+into always-on rules and procedures is rejected by "The template takes the same shape as this
+repository", which keeps all ten in `CLAUDE.md` because it is re-injected after compaction.
