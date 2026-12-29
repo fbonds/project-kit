@@ -4,14 +4,14 @@ Get the files at [github.com/fbonds/project-kit](https://github.com/fbonds/proje
 
 For solo developers, not teams.
 
-**#DeClaude.** On `agy-update` (2026-12-29), the template targets Antigravity CLI alone.
+**#DeClaude.** As of 2026-12-29, the template targets Antigravity CLI alone.
 `template/CLAUDE.md` became `template/AGENTS.md`, with `Writing` kept at the end.
 `template/HOWTOBUILD.md` and `template/HOWTOSAVESTATE.md` moved into `.agents/skills/`
 alongside a new `resume` skill. `template/.claude/settings.json` was replaced by optional
 zero-dependency hooks under `.agents/hooks.json` and `.agents/hooks/`. Rule 9 and
 `save-state` now check `~/.gemini/config/` and cross-session notes. `NEXT.md` drops the
 Claude Code compaction token rule. This repository's own root files remain on `CLAUDE.md`
-during this branch, and the previous Claude Code template stays in git history.
+for now, and the previous Claude Code template stays in git history.
 
 You can build real software with an AI agent now. You can also lose a week to an agent that
 says "done and verified" about something that was never checked.

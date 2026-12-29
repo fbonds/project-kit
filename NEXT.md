@@ -34,10 +34,10 @@ file: Claude Code re-injects `CLAUDE.md` then, and not this file.
 
 ## In flight
 
-**`agy-update` branch (started 2026-12-29 from `main` at `a347505`).** Under the Decided
-entry "The template targets Antigravity CLI", `template/` is now Antigravity-only:
-`template/AGENTS.md` (with `Writing` kept at the end, 11,496 bytes, well under the
-24,000-byte cap), `template/NEXT.md`, `template/DECISIONS.md`, `template/TRAPS.md`,
+**Antigravity CLI template (`agy-update`, merged to `main` on 2026-12-29 at `6f93c5d`).**
+Under the Decided entry "The template targets Antigravity CLI", `template/` is now
+Antigravity-only: `template/AGENTS.md` (with `Writing` kept at the end, 11,496 bytes, well
+under the 24,000-byte cap), `template/NEXT.md`, `template/DECISIONS.md`, `template/TRAPS.md`,
 `template/.agents/skills/{resume,build,save-state}/SKILL.md`, and optional zero-dependency
 hooks (`template/.agents/hooks.json`, `template/.agents/hooks/guard-git.sh`,
 `template/.agents/hooks/session-check.sh`). `template/CLAUDE.md`, `template/HOWTOBUILD.md`,
@@ -57,7 +57,7 @@ failed, exit 1; `broken-hooks.json` and `broken-session.sh`: `jq` exit 5). Setup
 four root files (planted placeholder printed `1`). `README.md` line-length (>93) and em-dash
 checks printed 0 (planted 94-char line and em dash both caught).
 
-Not tested yet on `agy-update`: live execution inside Antigravity CLI's own hook runner,
+Not tested yet: live execution inside Antigravity CLI's own hook runner,
 whether `{}` preserves permission prompts vs `"decision":"allow"`, live
 `.agents/rules/writing.md` loading, `\uXXXX` escapes in hook JSON input, a live cold-session
 run on the Antigravity template, and GitHub Pages rendering. Also not yet done: deciding
@@ -91,38 +91,34 @@ written for them, as Decided records.
 
 ## Committed, pushed, released: three separate questions
 
-As of 2026-12-29. Local checks ran inside the sandbox; remote checks (`git ls-remote`,
-`gh`) were blocked inside the sandbox (`Could not resolve host: github.com` and
-`operation not permitted` reading `~/.config/gh/config.yml`).
-`/Users/fletcher/.gemini/config/` was also unreadable (`Operation not permitted`).
+As of 2026-12-29. Local checks ran inside the sandbox; `git ls-remote` was blocked
+(`Could not resolve host: github.com`), and `/Users/fletcher/.gemini/config/` was unreadable
+(`Operation not permitted`). GitHub description and topics were updated and read back with
+`gh repo edit` / `gh repo view` outside the sandbox.
 
 **Uncommitted.** Apart from `AGY-UPDATE-HANDOFF.md` (untracked scratch, deliberately left
-uncommitted), the `agy-update` commit carrying this save commits all edits from the
-2026-12-29 session.
+uncommitted), the `main` commit carrying this save commits the `README.md` and `NEXT.md`
+updates.
 
-**Unpushed.** Branch `agy-update` has no upstream configured (`git rev-parse --abbrev-ref
-'@{upstream}'` reported `no upstream configured for branch 'agy-update'`). Snapshot, not to
-be trusted: local `main` is at `a347505`, and cached `origin/main` is at `a347505`. Live
-GitHub refs were not checked on 2026-12-29. The owner pushes, so this moves with no commit
-here to record it. A commit ID written into this file is the ID at the time of writing, and
-a rebase replaces it.
+**Unpushed.** Check with `git rev-list --left-right --count '@{upstream}...HEAD'` after a
+fetch. Snapshot, not to be trusted: before this commit, local `main` and cached
+`origin/main` were both at `6f93c5d`. Live GitHub refs were not checked on 2026-12-29. The
+owner pushes, so this moves with no commit here to record it.
 
 **Unreleased.** Nothing is released separately. Pushed to `main` is published. As last
-checked on 2026-12-09 19:16 UTC (not re-checked on 2026-12-29): GitHub had only `main`, at
-`d4fe50b` (cached `origin/main` is `a347505`; live GitHub refs were not checked on
-2026-12-29); the Pages site at
-https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`; last observed Pages
-build was `built` on `d4fe50b` at 17:25:08 UTC on 2026-12-09; no tags, releases, issues, or
-PRs existed then. The README rendered on the site at that check was from `7c43c1f`.
+checked on 2026-12-09 19:16 UTC (not re-checked on 2026-12-29): the Pages site at
+https://fbonds.github.io/project-kit/ is set to `main`, `/ (root)`; last observed build was
+`built` on `d4fe50b` at 17:25:08 UTC on 2026-12-09; no tags, releases, issues, or PRs
+existed then. The README rendered on the site at that check was from `7c43c1f`.
 
-**Outside the repository.** Not re-checked on 2026-12-29. As of 2026-12-09: the GitHub
-description (updated 2026-12-01) still says "Six Markdown files for Claude Code, and an
-optional settings file" and will need updating if `agy-update` merges to `main`. The site's
-description in `_config.yml` is updated to "A solo methodology for Antigravity CLI" on
-`agy-update` only (not on `main`). Topics on 2026-12-09 were `ai-assisted-coding`,
-`claude-code`, `claude-md`, and `developer-workflow`. github.com/fbonds/project-kit-harness
-still lists the harness as queued in its own `NEXT.md`, and only the owner can change or
-archive it.
+**Outside the repository.** Updated and read back from `gh repo view` on 2026-12-29: the
+GitHub description is "For solo developers, not teams. Markdown files, skills, and optional
+hooks for Antigravity CLI. Start each session with one sentence and the agent reports where
+your project stands. Nothing counts as verified until it has shown the check can fail."
+Topics are `ai-assisted-coding`, `developer-workflow`, `agents-md`, and `antigravity-cli`.
+The site's description in `_config.yml` is "A solo methodology for Antigravity CLI".
+github.com/fbonds/project-kit-harness still lists the harness as queued in its own
+`NEXT.md` (not re-checked on 2026-12-29), and only the owner can change or archive it.
 
 ## Open, not blocking
 
