@@ -1,37 +1,40 @@
 # Working in this repo
 
-**First session: set up the kit.** While `grep -n 'PROJECT\|YYYY-MM-DD' CLAUDE.md
-HOWTOSAVESTATE.md HOWTOBUILD.md NEXT.md DECISIONS.md TRAPS.md` prints anything, setup comes
+**First session: set up the kit.** While `grep -n 'PROJECT\|YYYY-MM-DD' AGENTS.md
+NEXT.md DECISIONS.md TRAPS.md .agents/skills/*/SKILL.md` prints anything, setup comes
 before any other work. Work out what you can from the repo: the project's name from the
 folder or the remote, the owner from `git config user.name`, the test command from the build
 files, and today's date. Then put each placeholder to the owner one at a time, with your
 recommended answer worded so that "yes" accepts it. Ask the same way for the fill-ins that
 carry no placeholder: the command that checks what this project publishes or deploys, at the
-top of `NEXT.md` and in step 1 of `HOWTOSAVESTATE.md`, and the project's own files in that
-file's list. Put the questions in `TRAPS.md` to the owner together, each with a recommended
-answer, which is "not known yet" where the repo cannot tell. Ask once whether the owner will
-enforce every rule in this file, recommending yes. If not, go through the rules one at a time
-and delete the ones they will not enforce, because a rule nobody enforces teaches the next
-reader that the rest are optional too. Show the diff, and on approval delete this paragraph,
-which the grep also matches. Setup is done when the grep prints nothing. Then ask what the
-owner is building first, and if it is new work, start the interview in `HOWTOBUILD.md`.
+top of `NEXT.md` and in step 1 of `.agents/skills/save-state/SKILL.md`, and the project's
+own files in that file's list. Put the questions in `TRAPS.md` to the owner together, each
+with a recommended answer, which is "not known yet" where the repo cannot tell. Ask once
+whether the owner will enforce every rule in this file, recommending yes. If not, go through
+the rules one at a time and delete the ones they will not enforce, because a rule nobody
+enforces teaches the next reader that the rest are optional too. Show the diff, and on
+approval delete this paragraph, which the grep also matches. Setup is done when the grep
+prints nothing. Then ask what the owner is building first, and if it is new work, start the
+interview in `.agents/skills/build/SKILL.md`.
 
 **Read `NEXT.md` first, and say that you have.** It is the working state: what shipped, what
 is in flight, what is queued. Then read `DECISIONS.md`, what was decided and ruled out, and
 `TRAPS.md`, what has cost time here before. Read all three before proposing anything, then
 report what is in flight and what is uncommitted before doing anything else. After the
-conversation is compacted, read `NEXT.md` again: Claude Code re-injects this file after
-compaction, and not `NEXT.md`.
+conversation is compacted, read `NEXT.md`, `DECISIONS.md` and `TRAPS.md` again: Antigravity
+has no `PreCompact` hook or `SessionStart` `compact` matcher to remind you automatically.
 
 **Treat its facts as dated, not current.** Every claim in it records what was true when it
 was checked. Anything outside this repo moves without a commit here to show it. The block
-at the top of `NEXT.md` has the commands that re-check the moving parts. Stored memories
-load before any file is read and go stale the same way, so check those against the repo
-too.
+at the top of `NEXT.md` has the commands that re-check the moving parts. Global config
+(`~/.gemini/config/`) and any cross-session notes load before any file is read and go stale
+the same way, so check those against the repo too.
 
-`HOWTOSAVESTATE.md` has the procedure for verifying state and saving it at the end of a
-session, plus what each file here is for. `HOWTOBUILD.md` has the procedure for building
-something new, from the first question to done. Read it before starting new work.
+Skills hold the procedures. `resume` (`.agents/skills/resume/SKILL.md`) checks state at
+session start. `save-state` (`.agents/skills/save-state/SKILL.md`) verifies and saves state
+at session end and lists what each file here is for. `build`
+(`.agents/skills/build/SKILL.md`) covers new work, from the first question to done. Read
+`build` before starting new work.
 
 **The tests run with `PROJECT_TEST_COMMAND`.** Run it before calling any change done, and
 say what it printed.
@@ -101,11 +104,12 @@ not restated; recover them from the original list", and the original list was a 
 four were nearly lost and had to be rebuilt from the README, the changelog and the git log.
 Write it out where it belongs, or record in plain words that it is lost.
 
-**9. Check stored memories against the repo.** They load before any file is read, so a stale
-memory outranks a correct `NEXT.md`. Anything a memory asserts about a file, a branch, a flag
-or a version is checkable; check it rather than assuming it still holds. Two were wrong
-within one week: one described a branch rebase that had never been done, and the other a tool
-setup that had been replaced months earlier.
+**9. Check global config and cross-session notes against the repo.** They load before any
+file is read, so a stale note outranks a correct `NEXT.md`. Anything a global rule or note
+asserts about a file, a branch, a flag or a version is checkable; check it rather than
+assuming it still holds. Two stored memories were wrong within one week: one described a
+branch rebase that had never been done, and the other a tool setup that had been replaced
+months earlier.
 
 **10. One item at a time: show the diff, wait for approval.** Commit only when asked, and
 never push: the owner pushes. **No failure sits behind this one.** It is a working agreement
@@ -132,7 +136,8 @@ Not checked: each thing, named.
 **How to work.** One item at a time: show the diff and wait for approval before applying
 the next. Stage explicitly by path, confirm with `git diff --cached --stat`, and never
 `git commit -am`. **Never push.** PROJECT_OWNER pushes, and PROJECT_OWNER deploys and
-releases.
+releases. Save state and start a fresh session between unrelated tasks, and after two
+corrections on the same point have not taken, rather than trying a third.
 
 **Confirm where you are before acting.** Say which working directory or repo you are in,
 and challenge it if it looks like the wrong one for the work being asked for. Two repos with

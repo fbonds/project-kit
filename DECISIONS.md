@@ -53,11 +53,6 @@ kit that enforces anything without the agent's cooperation. A deny rule matches 
 text, so it stops the usual form of a command and not every form, and the README says so.
 There is no root copy, for the reason there is no root `HOWTOSAVESTATE.md` (`e1c68ed`).
 
-**The kit stays written for Claude Code.** Shipping `AGENTS.md` as the main file, with
-`CLAUDE.md` importing it, was considered and not done: it adds a file and changes the setup
-grep and the check for copying the root files by mistake. The README says what to rename
-instead (`973cf51`).
-
 **The README no longer mentions the September review, and `docs/` carries all of it.**
 `e473d0a` cut it to one paragraph, and `5e3415c` removed that.
 
@@ -202,3 +197,11 @@ of the standards would break the stable numbering, and the rule already calls it
 working agreement, with the Working rules carrying the operating policy. Splitting the ten
 into always-on rules and procedures is rejected by "The template takes the same shape as this
 repository", which keeps all ten in `CLAUDE.md` because it is re-injected after compaction.
+
+**The template targets Antigravity CLI** (2026-12-29, owner's decision). On `agy-update`,
+`template/` becomes Antigravity-only: `AGENTS.md`, `NEXT.md`, `DECISIONS.md`, `TRAPS.md`,
+`.agents/skills/`, `.agents/hooks.json`, and `.agents/hooks/`. `Writing` stays at the end
+of `template/AGENTS.md` because `.agents/rules/writing.md` loading was not tested live.
+Parallel Claude Code and Antigravity templates and a shared core with both adapters were
+rejected. This repository's root files stay on `CLAUDE.md` during this branch. Replaces "The
+kit stays written for Claude Code" (`973cf51`).

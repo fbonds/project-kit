@@ -12,8 +12,9 @@
 > ```
 >
 > The rest of the checks, and the procedure for updating this file at the end of a session,
-> are in `HOWTOSAVESTATE.md`. Stored memories load before any file and go stale the same
-> way: check them against the repo rather than trusting them.
+> are in `.agents/skills/save-state/SKILL.md`. Global config (`~/.gemini/config/`) and any
+> cross-session notes load before any file and go stale the same way: check them against the
+> repo rather than trusting them.
 
 Updated YYYY-MM-DD. Working state for PROJECT. Say here which file is the design, which is
 the roadmap, and which is the public documentation, so this file is not mistaken for any
@@ -22,10 +23,10 @@ of them.
 Two more files hold what changes slowly: `DECISIONS.md`, what was decided and ruled out, and
 `TRAPS.md`, what has cost time here before. Read both at the start, after this one.
 
-Keep this file under 2,000 words by `wc -w`. After the conversation is compacted, Claude Code
-re-reads up to five recently used files, and one over 5,000 tokens comes back as a path
-without its content. The word count is a rough stand-in for that: a file heavy with code,
-paths or tables uses more tokens per word.
+Keep this file under 2,000 words by `wc -w`, so it stays cheap to read in full at session
+start and after compaction. (A file heavy with code, paths or tables uses more tokens per
+word.) Antigravity has no `PreCompact` hook or `SessionStart` `compact` matcher, so
+`AGENTS.md` tells the session to read this file again after compaction.
 
 ## In flight
 

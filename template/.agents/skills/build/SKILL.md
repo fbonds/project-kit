@@ -1,3 +1,11 @@
+---
+name: build
+description: >-
+  Procedure for building a new feature or making a small fix in PROJECT, from interview and
+  spec approval through failing-check-first tasks and dual review. Use when starting new
+  work.
+---
+
 # How to build
 
 The procedure for taking something new in PROJECT from an idea to built. Read it when work
@@ -38,19 +46,21 @@ for it wherever `docs/` is indexed. It holds:
 ## 3. Approval
 
 The owner approves the spec before any code is written. This is rule 4 applied to a whole
-piece of work. Plan mode in Claude Code holds edits until a plan is approved, except in a
-terminal session where bypass permissions are available, and can carry this step. Every
+piece of work. `/plan` in Antigravity can carry this step; whether `--mode plan`
+hard-blocks file edits was not tested, so wait for explicit approval before editing. Every
 `Open:` line is answered, or moved out of scope, before approval.
 
 ## 4. Build
 
 Start a fresh session for the build, so that it works from the spec rather than from the
-conversation that produced it. Take the tasks one at a time. For each:
+conversation that produced it. Save state and start a fresh session between unrelated tasks
+and after two failed corrections on the same point, rather than trying a third. Take the
+tasks one at a time. For each:
 
 1. Write the check first and run it. It must fail, and for the reason the task exists. A
    check that passes before the code is written is not checking the task.
 2. Write the code, and run the check until it passes.
-3. Run the whole test suite with the command `CLAUDE.md` names, so a task that breaks
+3. Run the whole test suite with the command `AGENTS.md` names, so a task that breaks
    something else is caught at that task and not three tasks later.
 4. Show the diff and wait for approval, as rule 10 says.
 
@@ -60,13 +70,16 @@ is still shown failing first.
 ## 5. Review
 
 For work with more than one task, two reviewers read the finished diff before it is called
-done, each in a second session or a subagent of its own. A reviewer that has not seen the
-reasoning reads what was built rather than what was meant.
+done, each in a second session or a read-only `research` subagent (`invoke_subagent` with
+`TypeName: "research"`). A reviewer that has not seen the reasoning reads what was built
+rather than what was meant. `research` subagents cannot run commands or tests themselves,
+so give them the diff and command output to inspect rather than expecting them to re-run
+checks.
 
 - **Against the spec:** gaps that affect correctness. Ask it to skip style, because a
   reviewer asked to find problems will always find some.
 - **Against the standards:** each place the diff, its commit messages or the build's reports
-  break one of the ten standards or the Writing section in `CLAUDE.md`, citing the rule.
+  break one of the ten standards or the Writing section in `AGENTS.md`, citing the rule.
 
 Read the two reports apart. Merged, one can hide the other: code can do what the spec asked
 and still report a check that was never shown failing.

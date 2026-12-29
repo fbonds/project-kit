@@ -54,12 +54,12 @@ top-level file or folder is published unless it is added there.
 
 ## Standards
 
-The ten standards are written out in `template/CLAUDE.md`, and they apply here as written.
+The ten standards are written out in `template/AGENTS.md`, and they apply here as written.
 `TRAPS.md` in this directory records this repository's own failures against them.
 
-The end-of-session procedure is `template/HOWTOSAVESTATE.md`. There is no copy here, because
-two copies drift. Where it asks for a list of the project's files, that list is the section
-above.
+The end-of-session procedure is `template/.agents/skills/save-state/SKILL.md`. There is no
+copy here, because two copies drift. Where it asks for a list of the project's files, that
+list is the section above.
 
 ## Working rules
 
@@ -80,6 +80,6 @@ what was deliberately rejected. Raise it rather than beginning it.
 ## Writing
 
 Every file here is public, so the writing rules apply to all of it and to how you write to
-the owner. They are in the Writing section of `template/CLAUDE.md`. Read that section before
+the owner. They are in the Writing section of `template/AGENTS.md`. Read that section before
 writing or editing prose here. They are not repeated in this file, so that there is one
 copy.

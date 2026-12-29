@@ -1,3 +1,11 @@
+---
+name: save-state
+description: >-
+  End-of-session procedure for PROJECT: verify state against the remote and artifacts,
+  update NEXT.md, DECISIONS.md, and TRAPS.md, check global config, and commit when asked.
+  Use when asked to save state or before pausing.
+---
+
 # How to save state
 
 The standing instruction for ending a session in this repo, so a session starting cold,
@@ -38,30 +46,37 @@ every file in the repo and none of the chat, so:
 
 ## The files, and how each session uses them
 
-<!-- Replace this list with the real files as the project grows one. Keep the first five
-     entries: they are the method. Add each new document the session it is created, with
-     what it is for and who it is written for. -->
+<!-- Replace this list with the real files as the project grows one. Keep the method
+     entries below. Add each new document the session it is created, with what it is for and
+     who it is written for. -->
 
-**1. `NEXT.md`, the working state.** What is true right now, with every external fact
+**1. `AGENTS.md`, the standing instructions.** Loaded on every session. Holds setup, the
+read-first and post-compaction rules, the test command, the ten standards, the check report
+shape, the working rules, and the Writing section.
+
+**2. `NEXT.md`, the working state.** What is true right now, with every external fact
 carrying the date it was checked and the method. Read it first, treat its facts as dated,
 update it whenever something ships, is verified, or is decided, and rewrite what went stale
 rather than appending a correction underneath. Remove finished items from In flight, as that
 section says.
 
-**2. `DECISIONS.md`, what was decided.** What was settled and why, what was ruled out and
+**3. `DECISIONS.md`, what was decided.** What was settled and why, what was ruled out and
 why, and anything the owner said not to do. Read it at the start. An entry in force is not
 rewritten; a changed decision is added as a new entry, under the rule written there.
 
-**3. `TRAPS.md`, what has cost time before.** The trap questions and their answers, and each
+**4. `TRAPS.md`, what has cost time before.** The trap questions and their answers, and each
 trap the project has hit. Read it at the start, and add a trap the same session it bites.
 
-**4. `HOWTOBUILD.md`, how new work is built.** The procedure from the first question to
-done. Each piece of work gets a spec under `docs/specs/`.
+**5. `.agents/skills/resume/SKILL.md`, how to start a session.** The session-start
+checklist.
 
-**5. `HOWTOSAVESTATE.md`, this file.** The procedure for ending a session, and the index of
-what every file here is for.
+**6. `.agents/skills/build/SKILL.md`, how new work is built.** The procedure from the first
+question to done. Each piece of work gets a spec under `docs/specs/`.
 
-**6. PROJECT files.** List them here: the design document, the roadmap, the public docs,
+**7. `.agents/skills/save-state/SKILL.md`, this file.** The procedure for ending a session,
+and the index of what every file here is for.
+
+**8. PROJECT files.** List them here: the design document, the roadmap, the public docs,
 the generated artifacts and their sources. For each, say what belongs in it and what does
 not, so the next session puts things in the right place rather than in `NEXT.md`.
 
@@ -78,6 +93,9 @@ git rev-list --left-right --count '@{upstream}...HEAD'   # left = behind, right 
 git status -sb && git worktree list
 ```
 
+Antigravity's terminal sandbox blocks network access by default. If a remote check fails
+inside the sandbox, report it as not checked or ask to run it outside the sandbox.
+
 **Whatever this project publishes or deploys.** Fill this in with the commands that read
 the real thing rather than a description of it, and keep them here once they work:
 
@@ -87,8 +105,8 @@ the real thing rather than a description of it, and keep them here once they wor
   against the working tree, because a deploy step that reports success is not evidence.
 - **A dashboard, console or registry** is checked by reading it, and the reading is dated,
   because those lag and change without notice.
-- **A check that cannot run here** (no credentials, a tool that will not start) is written
-  down as not run, never quietly skipped.
+- **A check that cannot run here** (no credentials, a tool that will not start, sandbox
+  block) is written down as not run, never quietly skipped.
 
 **The test suite**, and anything that can make a green run lie: a stale build directory, a
 runner that silently skips files, a fixture that regenerates what a test stripped.
@@ -123,24 +141,25 @@ Then run `wc -w NEXT.md`. If it prints more than 2,000, move material out before
 a finished item to the git log, a decision to `DECISIONS.md`, a trap to `TRAPS.md`, and a
 long plan or proposal to its own file under `docs/` with a pointer left behind.
 
-## Step 3: check stored memories against the repo
+## Step 3: check global config and cross-session notes against the repo
 
-Stored memories load before any file is read, so a stale memory outranks a correct
-`NEXT.md`. They are the one part of the system nothing else checks.
+Global config (`~/.gemini/config/`) and any cross-session notes load before any file is
+read, so a stale note outranks a correct `NEXT.md`. They are the one part of the system
+nothing else checks.
 
-Read every stored memory for this project, compare each claim against the repo and the
-checks above, and correct or delete what has drifted. A memory that names a file, a branch,
-a flag or a version is checkable: check it rather than assuming it still holds. Memories
-are for what the repo cannot say, such as how the owner wants to work and what is true
-outside these directories; anything the files already answer belongs in the files, because
-two copies of a fact drift apart and the wrong one is read first.
+Read any global rules or notes that mention this project, compare each claim against the
+repo and the checks above, and correct or delete what has drifted. A note that names a
+file, a branch, a flag or a version is checkable: check it rather than assuming it still
+holds. Notes are for what the repo cannot say, such as how the owner wants to work and what
+is true outside these directories; anything the files already answer belongs in the files,
+because two copies of a fact drift apart and the wrong one is read first.
 
-Then name, in the report, which memories were checked and which were changed.
+Then name, in the report, which files or notes were checked and which were changed.
 
 ## Step 4: commit, and report
 
 Stage explicitly, by path, and confirm with `git diff --cached --stat` before committing.
-Never `git commit -am`. Do not push: the owner pushes.
+Never `git commit -am`. Commit only when asked, and do not push: the owner pushes.
 
 Then say, in the reply: what was written and where, what was verified with the date, and
 **what could not be verified**, naming each thing rather than omitting it.

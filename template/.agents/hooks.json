@@ -1,0 +1,25 @@
+{
+  "session-check": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "sh ./hooks/session-check.sh",
+        "timeout": 30
+      }
+    ]
+  },
+  "guard-git": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "sh ./hooks/guard-git.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
